@@ -1,0 +1,10 @@
+FROM python:3.15-slim
+COPY --from=docker.io/astral/uv:latest /uv /uvx /bin/
+
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev --no-install-project --no-cache
+
+WORKDIR /src
+COPY /src /src
+
+CMD ["uv", "run", "gunicorn", "main.asgi:application", "--worker-class", "asgi", "--bind", "0.0.0.0:8000"]
