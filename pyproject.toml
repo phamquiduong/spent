@@ -1,0 +1,10 @@
+[project]
+name = "spent"
+version = "0.0.1"
+description = "A simple and intuitive web application for tracking personal expenses, managing income, and monitoring financial activities."
+readme = "README.md"
+authors = [
+    { name = "phamquiduong", email = "phamquiduong@outlook.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
