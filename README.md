@@ -16,6 +16,12 @@
 > .\scripts\run.bat
 > ```
 
+> Rebuild Django
+>
+> ```powershell
+> .\scripts\django.bat
+> ```
+
 > Migrate
 >
 > ```powershell
