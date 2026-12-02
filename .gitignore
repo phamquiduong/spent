@@ -6,3 +6,4 @@ __pycache__/
 
 # Docker data
 /docker/postgresql/
+/static/

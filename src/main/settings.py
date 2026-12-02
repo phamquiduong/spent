@@ -1,12 +1,14 @@
+import os
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-SECRET_KEY = "django-insecure-!f&mbz4xc78r&2e&1xy^lza6(x&ax72mvpz^%-w@)tgyjl_2$@"
+SECRET_KEY = os.environ["SECRET_KEY"]
 
-DEBUG = True
+DEBUG = os.environ["DEBUG"].lower() == "true"
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = os.environ["ALLOWED_HOSTS"].split(",") if os.environ["ALLOWED_HOSTS"] else []
+CSRF_TRUSTED_ORIGINS = os.environ["CSRF_TRUSTED_ORIGINS"].split(",") if os.environ["CSRF_TRUSTED_ORIGINS"] else []
 
 INSTALLED_APPS = [
     "django.contrib.admin",
@@ -15,6 +17,9 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    # Applications
+    "common",
+    "account",
 ]
 
 MIDDLEWARE = [
@@ -48,10 +53,16 @@ WSGI_APPLICATION = "main.wsgi.application"
 
 DATABASES = {
     "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "db.sqlite3",
+        "ENGINE": "django.db.backends.postgresql",
+        "HOST": os.environ["DB_HOST"],
+        "PORT": os.environ["DB_PORT"],
+        "USER": os.environ["DB_USER"],
+        "PASSWORD": os.environ["DB_PASS"],
+        "NAME": os.environ["DB_NAME"],
     }
 }
+
+AUTH_USER_MODEL = "account.User"
 
 AUTH_PASSWORD_VALIDATORS = [
     {
@@ -77,6 +88,7 @@ USE_I18N = True
 USE_TZ = True
 
 STATIC_URL = "static/"
+STATIC_ROOT = BASE_DIR.parent / "static"
 
 MAILERS = {
     "default": {
