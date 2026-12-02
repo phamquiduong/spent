@@ -25,6 +25,8 @@ services:
     restart: always
 
   cloudflared:
+    profiles:
+      - deploy
     image: cloudflare/cloudflared:latest
     command: tunnel --url http://nginx:80
     restart: always
