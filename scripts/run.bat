@@ -6,6 +6,4 @@ if not exist .env (
     copy .env.example .env
 )
 
-docker compose down
-
-docker compose up --build -d
+docker compose up -d
