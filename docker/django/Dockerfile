@@ -7,4 +7,6 @@ RUN uv sync --frozen --no-dev --no-install-project --no-cache
 WORKDIR /src
 COPY /src /src
 
+EXPOSE 8000
+
 CMD ["uv", "run", "gunicorn", "main.asgi:application", "--worker-class", "asgi", "--bind", "0.0.0.0:8000"]
