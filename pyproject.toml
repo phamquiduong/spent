@@ -13,3 +13,6 @@ dependencies = [
     "psycopg[binary]>=3.3.9",
     "redis>=8.2.0",
 ]
+
+[tool.ruff]
+line-length = 120
