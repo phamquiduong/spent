@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 07:07+0700\n"
+"POT-Creation-Date: 2026-12-04 13:08+0700\n"
 "PO-Revision-Date: 2026-12-04 06:46+0700\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Vietnamese <vi@li.org>\n"
@@ -34,7 +34,7 @@ msgid "phone number"
 msgstr "Số điện thoại"
 
 #: account/templates/account/pages/register.html:6
-#: common/templates/components/nav.html:30
+#: common/templates/components/nav.html:55
 msgid "register"
 msgstr "Đăng ký"
 
@@ -58,6 +58,10 @@ msgstr "Xác nhận mật khẩu"
 msgid "create account"
 msgstr "Tạo tài khoản"
 
+#: account/views/logout.py:10
+msgid "good bye"
+msgstr "Tạm biệt nhé, hẹn sớm gặp lại!"
+
 #: account/views/register.py:18
 msgid "create account success"
 msgstr "Tạo tài khoản thành công"
@@ -66,9 +70,17 @@ msgstr "Tạo tài khoản thành công"
 msgid "menu"
 msgstr "Menu"
 
-#: common/templates/components/nav.html:20 common/templates/pages/home.html:6
+#: common/templates/components/nav.html:21 common/templates/pages/home.html:6
 msgid "home"
 msgstr "Trang chủ"
+
+#: common/templates/components/nav.html:38
+msgid "profile"
+msgstr "Trang cá nhân"
+
+#: common/templates/components/nav.html:47
+msgid "logout"
+msgstr "Rời khỏi đây"
 
 #: common/templates/components/toast.html:13
 msgid "success"

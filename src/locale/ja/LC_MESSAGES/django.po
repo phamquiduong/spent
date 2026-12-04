@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 07:08+0700\n"
+"POT-Creation-Date: 2026-12-04 13:08+0700\n"
 "PO-Revision-Date: 2026-12-04 06:58+0700\n"
 "Last-Translator: Translator <translator@example.com>\n"
 "Language-Team: Japanese <ja@li.org>\n"
@@ -35,7 +35,7 @@ msgid "phone number"
 msgstr "電話番号"
 
 #: account/templates/account/pages/register.html:6
-#: common/templates/components/nav.html:30
+#: common/templates/components/nav.html:55
 msgid "register"
 msgstr "新規登録"
 
@@ -59,6 +59,10 @@ msgstr "パスワード（確認）"
 msgid "create account"
 msgstr "アカウントを作成"
 
+#: account/views/logout.py:10
+msgid "good bye"
+msgstr ""
+
 #: account/views/register.py:18
 msgid "create account success"
 msgstr "アカウントの作成が完了しました。"
@@ -67,9 +71,17 @@ msgstr "アカウントの作成が完了しました。"
 msgid "menu"
 msgstr "メニュー"
 
-#: common/templates/components/nav.html:20 common/templates/pages/home.html:6
+#: common/templates/components/nav.html:21 common/templates/pages/home.html:6
 msgid "home"
 msgstr "ホーム"
+
+#: common/templates/components/nav.html:38
+msgid "profile"
+msgstr ""
+
+#: common/templates/components/nav.html:47
+msgid "logout"
+msgstr ""
 
 #: common/templates/components/toast.html:13
 msgid "success"
