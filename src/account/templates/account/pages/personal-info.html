@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% load i18n %}
+
+{% block title %}
+{% trans 'personal info' %}
+{% endblock title %}
+
+{% block nav %}
+{% include "components/nav.html" with path="account-register" %}
+{% endblock nav %}
+
+{% block main %}
+<div class="container bg-1 mt-9 p-5 rounded border shadow" style="max-width: 35rem">
+  <h4 class="text-center mb-9 mt-5">{% trans 'personal info' %}</h4>
+
+  <form method="post">
+    {% csrf_token %}
+
+    <div class="accordion mb-9">
+      <details class="accordion-item">
+        <summary class="accordion-header">
+          <div class="me-5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-person-badge" viewBox="0 0 16 16">
+              <path d="M6.5 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1zM11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
+              <path d="M4.5 0A2.5 2.5 0 0 0 2 2.5V14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2.5A2.5 2.5 0 0 0 11.5 0zM3 2.5A1.5 1.5 0 0 1 4.5 1h7A1.5 1.5 0 0 1 13 2.5v10.795a4.2 4.2 0 0 0-.776-.492C11.392 12.387 10.063 12 8 12s-3.392.387-4.224.803a4.2 4.2 0 0 0-.776.492z" />
+            </svg>
+          </div>
+          <div>
+            <h5>{% trans 'full name' %}</h5>
+            <span>{{ user.full_name|default:'-' }}</span>
+          </div>
+        </summary>
+        <div class="accordion-body">
+          <div class="form-field mb-5">
+            <label for="inputFirstName" class="form-label">{% trans 'first name' %}</label>
+            <input type="text" class="form-control" id="inputFirstName" name="first_name" value="{{ form.first_name.value|default:'' }}" />
+            {% include "components/field-error.html" with name="first_name" %}
+          </div>
+
+          <div class="form-field mb-5">
+            <label for="inputMiddleName" class="form-label">{% trans 'middle name' %}</label>
+            <input type="text" class="form-control" id="inputMiddleName" name="middle_name" value="{{ form.middle_name.value|default:'' }}" />
+            {% include "components/field-error.html" with name="middle_name" %}
+          </div>
+
+          <div class="form-field">
+            <label for="inputLastName" class="form-label">{% trans 'last name' %}</label>
+            <input type="text" class="form-control" id="inputLastName" name="last_name" value="{{ form.last_name.value|default:'' }}" />
+            {% include "components/field-error.html" with name="last_name" %}
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion-item">
+        <summary class="accordion-header">
+          <div class="me-5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-translate" viewBox="0 0 16 16">
+              <path d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z" />
+              <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31" />
+            </svg>
+          </div>
+          <div>
+            <h5>{% trans 'language' %}</h5>
+            <span>{{ form.instance.get_language_display }}</span>
+          </div>
+        </summary>
+        <div class="accordion-body">
+          <div class="form-field">
+            <label for="selectLanguage" class="form-label">{% trans 'language' %}</label>
+            <select class="form-control" id="selectLanguage" name="language">
+              {% for code, name in languages.choices %}
+              <option value="{{ code }}" {% if form.language.value == code %}selected{%endif%}>{{ name }}</option>
+              {% endfor %}
+            </select>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <div class="d-grid gap-2">
+      <button type="submit" class="theme-primary btn-solid">{% trans 'update' %}</button>
+    </div>
+  </form>
+</div>
+{% endblock main %}

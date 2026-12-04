@@ -20,6 +20,23 @@ class User(AbstractUser):
         _("phone number"), max_length=16, unique=True, null=True, blank=True, validators=[phone_number_validator]
     )
 
+    first_name = models.CharField(_("first name"), max_length=150, blank=True, null=True)
+    last_name = models.CharField(_("last name"), max_length=150, blank=True, null=True)
+    middle_name = models.CharField(_("middle name"), max_length=150, blank=True, null=True)
+
+    @property
+    def full_name(self):
+        return " ".join(
+            name.strip() for name in [self.last_name, self.middle_name, self.first_name] if name and name.strip()
+        )
+
+    class Language(models.TextChoices):
+        VI = "vi", "Tiếng Việt"
+        EN = "en", "English"
+        JA = "ja", "日本語"
+
+    language = models.CharField(max_length=2, choices=Language, default=Language.VI)
+
     REQUIRED_FIELDS: ClassVar[list] = []
 
     objects = UserManager()
