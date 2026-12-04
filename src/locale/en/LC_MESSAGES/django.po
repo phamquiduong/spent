@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 00:46+0700\n"
+"POT-Creation-Date: 2026-12-05 01:28+0700\n"
 "PO-Revision-Date: 2026-12-05 00:47+0700\n"
 "Last-Translator: Translator <translator@example.com>\n"
 "Language-Team: English <en@li.org>\n"
@@ -25,23 +25,23 @@ msgstr "Passwords don't match."
 msgid "this username is already taken, please choose another one."
 msgstr "That username is already taken. Please choose another one."
 
-#: account/models.py:18
+#: account/models.py:20
 msgid "email address"
 msgstr "Email address"
 
-#: account/models.py:20
+#: account/models.py:22
 msgid "phone number"
 msgstr "Phone number"
 
-#: account/models.py:23 account/templates/account/pages/personal-info.html:36
+#: account/models.py:25 account/templates/account/pages/personal-info.html:37
 msgid "first name"
 msgstr "First name"
 
-#: account/models.py:24 account/templates/account/pages/personal-info.html:48
+#: account/models.py:26 account/templates/account/pages/personal-info.html:49
 msgid "last name"
 msgstr "Last name"
 
-#: account/models.py:25 account/templates/account/pages/personal-info.html:42
+#: account/models.py:27 account/templates/account/pages/personal-info.html:43
 msgid "middle name"
 msgstr "Middle name"
 
@@ -51,16 +51,28 @@ msgstr "Middle name"
 msgid "personal info"
 msgstr "Personal info"
 
-#: account/templates/account/pages/personal-info.html:30
+#: account/templates/account/pages/personal-info.html:31
 msgid "full name"
 msgstr "Full name"
 
-#: account/templates/account/pages/personal-info.html:64
-#: account/templates/account/pages/personal-info.html:70
+#: account/templates/account/pages/personal-info.html:66
+#: account/templates/account/pages/personal-info.html:73
 msgid "language"
 msgstr "Language"
 
-#: account/templates/account/pages/personal-info.html:82
+#: account/templates/account/pages/personal-info.html:93
+msgid "telegram"
+msgstr ""
+
+#: account/templates/account/pages/personal-info.html:109
+msgid "telegram bot token"
+msgstr ""
+
+#: account/templates/account/pages/personal-info.html:115
+msgid "telegram chat id"
+msgstr ""
+
+#: account/templates/account/pages/personal-info.html:124
 msgid "update"
 msgstr "Update"
 
@@ -140,6 +152,10 @@ msgstr "Don't have an account?"
 #: authentication/views/login.py:17
 msgid "login success"
 msgstr "Welcome back!"
+
+#: authentication/views/login.py:18
+msgid "you just signed in to spent—wasn’t you? let us know right away."
+msgstr ""
 
 #: authentication/views/logout.py:13
 msgid "good bye"

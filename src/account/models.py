@@ -1,4 +1,4 @@
-from typing import ClassVar
+from typing import Any, ClassVar
 
 from django.contrib.auth.models import AbstractUser
 from django.contrib.auth.models import UserManager as AbstractUserManager
@@ -6,6 +6,8 @@ from django.db import models
 from django.utils.translation import gettext_lazy as _
 
 from common.validators import phone_number_validator
+from notification.services.base import Notification
+from notification.services.telegram import TelegramProvider
 
 
 class UserManager(AbstractUserManager):
@@ -37,9 +39,22 @@ class User(AbstractUser):
 
     language = models.CharField(max_length=2, choices=Language, default=Language.VI)
 
+    telegram_bot_token = models.CharField(max_length=255, blank=True, null=True)
+    telegram_chat_id = models.CharField(max_length=255, blank=True, null=True)
+
     REQUIRED_FIELDS: ClassVar[list] = []
 
     objects = UserManager()
+
+    def __init__(self, *args: Any, **kwargs: Any) -> None:
+        super().__init__(*args, **kwargs)
+
+        providers = []
+
+        if self.telegram_bot_token and self.telegram_chat_id:
+            providers.append(TelegramProvider(bot_token=self.telegram_bot_token, chat_id=self.telegram_chat_id))
+
+        self.notification = Notification(*providers)
 
     class Meta:
         db_table = "users"
