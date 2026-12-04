@@ -48,7 +48,7 @@
             <div class="menu">
               <a class="menu-item" href="#">{% trans 'profile' %}</a>
               <hr class="menu-divider">
-              <form action="{% url 'account-logout' %}" method="post">
+              <form action="{% url 'auth-logout' %}" method="post">
                 {% csrf_token %}
                 <button type="submit" class="btn btn-link theme-danger menu-item">
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-right" viewBox="0 0 16 16">
@@ -62,7 +62,7 @@
           </li>
           {% else %}
           <li class="nav-item">
-            <button type="button" class="{% if path == 'account-register' %}active{% endif %} btn-outline theme-primary btn-styled" onclick="window.location.href=`{% url 'account-register' %}`;">{% trans 'register' %}</button>
+            <button type="button" class="{% if path == 'account-register' %}active{% endif %} btn-outline theme-primary btn-styled" onclick="window.location.href=`{% url 'auth-login' %}`;">{% trans 'login' %}</button>
           </li>
           {% endif %}
         </ul>

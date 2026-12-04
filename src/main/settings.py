@@ -20,6 +20,7 @@ INSTALLED_APPS = [
     # Applications
     "common",
     "account",
+    "authentication",
 ]
 
 MIDDLEWARE = [

@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% load i18n %}
+
+{% block title %}
+{% trans 'login' %}
+{% endblock title %}
+
+{% block nav %}
+{% include "components/nav.html" with path="account-register" %}
+{% endblock nav %}
+
+{% block main %}
+<div class="container bg-1 mt-9 p-9 rounded border shadow" style="max-width: 35rem">
+  <h4 class="text-center mb-9 mt-5">{% trans 'welcome back to system' %}</h4>
+
+  <form method="post">
+    {% csrf_token %}
+
+    <div class="form-field mb-5">
+      <label for="inputUsername" class="form-label">{% trans "username" %}</label>
+      <input type="text" class="form-control" id="inputUsername" name="username" value="{{ form.username.value|default:'' }}" required />
+      {% include "components/field-error.html" with name="username" %}
+    </div>
+
+    <div class="form-field mb-9">
+      <label for="inputPassword" class="form-label">{% trans "password" %}</label>
+      <input type="password" class="form-control" id="inputPassword" name="password" value="{{ form.password.value|default:'' }}" required />
+      {% include "components/field-error.html" with name="password" %}
+    </div>
+
+    <div class="d-grid gap-2">
+      <button type="submit" class="theme-primary btn-solid btn-styled">{% trans "login" %}</button>
+    </div>
+  </form>
+
+  <hr class="my-9">
+
+  <div class="text-end fs-sm mb-5">
+    {% trans 'not have account' %} <a href="{% url 'account-register' %}">{% trans 'register new account' %}</a>
+  </div>
+</div>
+{% endblock main %}

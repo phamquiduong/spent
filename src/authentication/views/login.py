@@ -1,0 +1,18 @@
+from django.contrib import messages
+from django.contrib.auth import login
+from django.http import HttpRequest, HttpResponse
+from django.shortcuts import redirect, render
+from django.utils.translation import gettext_lazy as _
+
+from authentication.forms.login import LoginForm
+
+
+def login_view(request: HttpRequest) -> HttpResponse:
+    form = LoginForm(request.POST or None)
+
+    if form.is_valid():
+        login(request, form.user)
+        messages.success(request, _("login success"))
+        return redirect("home")
+
+    return render(request, "auth/pages/login.html", {"form": form})

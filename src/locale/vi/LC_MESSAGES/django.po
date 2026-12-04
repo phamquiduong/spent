@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 13:08+0700\n"
-"PO-Revision-Date: 2026-12-04 06:46+0700\n"
+"POT-Creation-Date: 2026-12-04 14:09+0700\n"
+"PO-Revision-Date: 2026-12-04 14:09+0700\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Vietnamese <vi@li.org>\n"
 "Language: vi\n"
@@ -19,81 +19,117 @@ msgstr ""
 
 #: account/forms/register.py:25
 msgid "passwords do not match."
-msgstr "Mật khẩu không khớp."
+msgstr "Mật khẩu nhập lại chưa khớp."
 
 #: account/forms/register.py:36
 msgid "this username is already taken, please choose another one."
-msgstr "Tên đăng nhập này đã được sử dụng, vui lòng chọn tên khác."
+msgstr "Tên đăng nhập này đã có người dùng, bạn chọn tên khác nhé."
 
 #: account/models.py:18
 msgid "email address"
-msgstr "Địa chỉ email"
+msgstr "Email"
 
 #: account/models.py:20
 msgid "phone number"
 msgstr "Số điện thoại"
 
 #: account/templates/account/pages/register.html:6
-#: common/templates/components/nav.html:55
 msgid "register"
 msgstr "Đăng ký"
 
 #: account/templates/account/pages/register.html:15
+#: authentication/templates/auth/pages/login.html:40
 msgid "register new account"
 msgstr "Đăng ký tài khoản mới"
 
 #: account/templates/account/pages/register.html:21
+#: authentication/templates/auth/pages/login.html:21
 msgid "username"
 msgstr "Tên đăng nhập"
 
 #: account/templates/account/pages/register.html:27
+#: authentication/templates/auth/pages/login.html:27
 msgid "password"
 msgstr "Mật khẩu"
 
 #: account/templates/account/pages/register.html:39
 msgid "confirm password"
-msgstr "Xác nhận mật khẩu"
+msgstr "Nhập lại mật khẩu"
 
 #: account/templates/account/pages/register.html:45
 msgid "create account"
 msgstr "Tạo tài khoản"
 
-#: account/views/logout.py:10
-msgid "good bye"
-msgstr "Tạm biệt nhé, hẹn sớm gặp lại!"
+#: account/templates/account/pages/register.html:52
+msgid "already have an account"
+msgstr "Đã có tài khoản rồi?"
 
-#: account/views/register.py:18
+#: account/templates/account/pages/register.html:52
+msgid "login now"
+msgstr "Đăng nhập ngay"
+
+#: account/views/register.py:16
 msgid "create account success"
-msgstr "Tạo tài khoản thành công"
+msgstr "Tạo tài khoản thành công!"
 
-#: common/templates/components/nav.html:13
+#: authentication/forms/login.py:22
+msgid "username does not exist"
+msgstr "Không tìm thấy tên đăng nhập này."
+
+#: authentication/forms/login.py:30
+msgid "password is incorrect"
+msgstr "Sai mật khẩu rồi."
+
+#: authentication/templates/auth/pages/login.html:6
+#: authentication/templates/auth/pages/login.html:33
+#: common/templates/components/nav.html:65
+msgid "login"
+msgstr "Đăng nhập"
+
+#: authentication/templates/auth/pages/login.html:15
+msgid "welcome back to system"
+msgstr "Chào mừng bạn quay lại!"
+
+#: authentication/templates/auth/pages/login.html:40
+msgid "not have account"
+msgstr "Chưa có tài khoản?"
+
+#: authentication/views/login.py:15
+msgid "login success"
+msgstr "Đăng nhập thành công!"
+
+#: authentication/views/logout.py:10
+msgid "good bye"
+msgstr "Hẹn gặp lại bạn nhé!"
+
+#: common/templates/components/nav.html:14
 msgid "menu"
 msgstr "Menu"
 
-#: common/templates/components/nav.html:21 common/templates/pages/home.html:6
+#: common/templates/components/nav.html:22 common/templates/pages/home.html:6
 msgid "home"
 msgstr "Trang chủ"
 
-#: common/templates/components/nav.html:38
+#: common/templates/components/nav.html:49
 msgid "profile"
 msgstr "Trang cá nhân"
 
-#: common/templates/components/nav.html:47
+#: common/templates/components/nav.html:58
 msgid "logout"
-msgstr "Rời khỏi đây"
+msgstr "Đăng xuất"
 
 #: common/templates/components/toast.html:13
 msgid "success"
 msgstr "Thành công"
 
-#: common/templates/components/toast.html:21
+#: common/templates/components/toast.html:22
 msgid "error"
-msgstr "Lỗi"
+msgstr "Có lỗi rồi"
 
 #: common/validators.py:6
 msgid "enter a valid international phone number (e.g. +84123456789)."
-msgstr "Nhập số điện thoại quốc tế hợp lệ (ví dụ: +84123456789)."
+msgstr "Nhập số điện thoại quốc tế hợp lệ nhé (ví dụ: +84123456789)."
 
 #: common/validators.py:12
 msgid "usernames may only contain letters, numbers, and underscores"
-msgstr "Tên đăng nhập chỉ được chứa chữ cái, chữ số và dấu gạch dưới"
+msgstr "Tên đăng nhập chỉ gồm chữ cái, chữ số và dấu gạch dưới thôi nhé."
