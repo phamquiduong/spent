@@ -4,9 +4,11 @@ from django.http import HttpRequest, HttpResponse
 from django.shortcuts import redirect, render
 from django.utils.translation import gettext_lazy as _
 
+from authentication.decorators.auth import require_not_auth
 from authentication.forms.login import LoginForm
 
 
+@require_not_auth
 def login_view(request: HttpRequest) -> HttpResponse:
     form = LoginForm(request.POST or None)
 

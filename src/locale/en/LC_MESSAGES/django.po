@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 00:30+0700\n"
-"PO-Revision-Date: 2026-12-04 14:36+0700\n"
+"POT-Creation-Date: 2026-12-05 00:46+0700\n"
+"PO-Revision-Date: 2026-12-05 00:47+0700\n"
 "Last-Translator: Translator <translator@example.com>\n"
 "Language-Team: English <en@li.org>\n"
 "Language: en\n"
@@ -23,11 +23,11 @@ msgstr "Passwords don't match."
 
 #: account/forms/register.py:36
 msgid "this username is already taken, please choose another one."
-msgstr "That username is already taken. Try another one."
+msgstr "That username is already taken. Please choose another one."
 
 #: account/models.py:18
 msgid "email address"
-msgstr "Email"
+msgstr "Email address"
 
 #: account/models.py:20
 msgid "phone number"
@@ -99,17 +99,25 @@ msgstr "Already have an account?"
 msgid "login now"
 msgstr "Log in"
 
-#: account/views/personal_info.py:17
+#: account/views/personal_info.py:19
 msgid "update personal info success"
-msgstr "Personal info updated!"
+msgstr "Personal info updated."
 
-#: account/views/register.py:16
+#: account/views/register.py:18
 msgid "create account success"
-msgstr "Your account is ready!"
+msgstr "Your account has been created."
+
+#: authentication/decorators/auth.py:10
+msgid "you must login"
+msgstr "Please log in to continue."
+
+#: authentication/decorators/auth.py:20
+msgid "you already login"
+msgstr "You're already logged in."
 
 #: authentication/forms/login.py:22
 msgid "username does not exist"
-msgstr "We couldn't find that username."
+msgstr "We couldn't find an account with that username."
 
 #: authentication/forms/login.py:30
 msgid "password is incorrect"
@@ -129,13 +137,13 @@ msgstr "Welcome back!"
 msgid "not have account"
 msgstr "Don't have an account?"
 
-#: authentication/views/login.py:15
+#: authentication/views/login.py:17
 msgid "login success"
 msgstr "Welcome back!"
 
-#: authentication/views/logout.py:10
+#: authentication/views/logout.py:13
 msgid "good bye"
-msgstr "See you next time!"
+msgstr "You've been logged out."
 
 #: common/templates/components/nav.html:14
 msgid "menu"
@@ -153,9 +161,13 @@ msgstr "Log out"
 msgid "success"
 msgstr "Success"
 
-#: common/templates/components/toast.html:22
+#: common/templates/components/toast.html:23
+msgid "warning"
+msgstr "Warning"
+
+#: common/templates/components/toast.html:32
 msgid "error"
-msgstr "Something went wrong"
+msgstr "Error"
 
 #: common/validators.py:6
 msgid "enter a valid international phone number (e.g. +84123456789)."
@@ -163,7 +175,7 @@ msgstr "Enter a valid international phone number (e.g., +84123456789)."
 
 #: common/validators.py:12
 msgid "usernames may only contain letters, numbers, and underscores"
-msgstr "Use only letters, numbers, and underscores."
+msgstr "Usernames may only contain letters, numbers, and underscores."
 
 #~ msgid "profile"
 #~ msgstr "Profile"
