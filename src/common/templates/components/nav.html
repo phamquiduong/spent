@@ -1,8 +1,9 @@
 {% load i18n %}
+{% load static %}
 
 <nav class="navbar md:navbar-expand sticky-top bg-1 shadow-sm border-bottom">
   <div class="container">
-    <a class="navbar-brand" href="#">Spent</a>
+    <a class="navbar-brand" href="{% url 'home' %}">Spent</a>
 
     <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarText" aria-controls="navbarText" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon" aria-hidden="true"></span>
@@ -25,8 +26,18 @@
 
         <hr>
 
-        {% if user.is_authenticated %}
         <ul class="nav navbar-nav">
+          <li class="nav-item">
+            <button id="theme-toggle" type="button" class="btn-outline theme-info btn-styled me-4">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M6.225 1.227A7.5 7.5 0 0 1 10.5 8a7.5 7.5 0 0 1-4.275 6.773 7 7 0 1 0 0-13.546M4.187.966a8 8 0 1 1 7.627 14.069A8 8 0 0 1 4.186.964z" />
+              </svg>
+            </button>
+            <!-- Switch theme -->
+            <script src="{% static 'js/switch-theme.js' %}"></script>
+          </li>
+
+          {% if user.is_authenticated %}
           <li class="nav-item">
             <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
               {{ user.username }}
@@ -49,12 +60,12 @@
               </form>
             </div>
           </li>
+          {% else %}
+          <li class="nav-item">
+            <button type="button" class="{% if path == 'account-register' %}active{% endif %} btn-outline theme-primary btn-styled" onclick="window.location.href=`{% url 'account-register' %}`;">{% trans 'register' %}</button>
+          </li>
+          {% endif %}
         </ul>
-        {% else %}
-        <span class="navbar-text">
-          <button type="button" class="{% if path == 'account-register' %}active{% endif %} btn-outline theme-primary" onclick="window.location.href=`{% url 'account-register' %}`;">{% trans 'register' %}</button>
-        </span>
-        {% endif %}
       </div>
     </dialog>
   </div>
