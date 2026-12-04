@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 14:35+0700\n"
+"POT-Creation-Date: 2026-12-05 00:30+0700\n"
 "PO-Revision-Date: 2026-12-04 14:35+0700\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Vietnamese <vi@li.org>\n"
@@ -32,6 +32,37 @@ msgstr "Email"
 #: account/models.py:20
 msgid "phone number"
 msgstr "Số điện thoại"
+
+#: account/models.py:23 account/templates/account/pages/personal-info.html:36
+msgid "first name"
+msgstr "Tên"
+
+#: account/models.py:24 account/templates/account/pages/personal-info.html:48
+msgid "last name"
+msgstr "Họ"
+
+#: account/models.py:25 account/templates/account/pages/personal-info.html:42
+msgid "middle name"
+msgstr "Tên đệm"
+
+#: account/templates/account/pages/personal-info.html:6
+#: account/templates/account/pages/personal-info.html:15
+#: common/templates/components/nav.html:50
+msgid "personal info"
+msgstr "Thông tin cá nhân"
+
+#: account/templates/account/pages/personal-info.html:30
+msgid "full name"
+msgstr "Họ và tên"
+
+#: account/templates/account/pages/personal-info.html:64
+#: account/templates/account/pages/personal-info.html:70
+msgid "language"
+msgstr "Ngôn ngữ"
+
+#: account/templates/account/pages/personal-info.html:82
+msgid "update"
+msgstr "Cập nhật"
 
 #: account/templates/account/pages/register.html:6
 msgid "register"
@@ -68,6 +99,10 @@ msgstr "Đã có tài khoản rồi?"
 msgid "login now"
 msgstr "Đăng nhập ngay"
 
+#: account/views/personal_info.py:17
+msgid "update personal info success"
+msgstr "Cập nhật thông tin cá nhân thành công!"
+
 #: account/views/register.py:16
 msgid "create account success"
 msgstr "Tạo tài khoản thành công!"
@@ -82,7 +117,7 @@ msgstr "Sai mật khẩu rồi."
 
 #: authentication/templates/auth/pages/login.html:6
 #: authentication/templates/auth/pages/login.html:33
-#: common/templates/components/nav.html:85
+#: common/templates/components/nav.html:68
 msgid "login"
 msgstr "Đăng nhập"
 
@@ -110,11 +145,7 @@ msgstr "Menu"
 msgid "home"
 msgstr "Trang chủ"
 
-#: common/templates/components/nav.html:69
-msgid "profile"
-msgstr "Trang cá nhân"
-
-#: common/templates/components/nav.html:78
+#: common/templates/components/nav.html:61
 msgid "logout"
 msgstr "Đăng xuất"
 
@@ -133,3 +164,6 @@ msgstr "Nhập số điện thoại quốc tế hợp lệ nhé (ví dụ: +8412
 #: common/validators.py:12
 msgid "usernames may only contain letters, numbers, and underscores"
 msgstr "Tên đăng nhập chỉ gồm chữ cái, chữ số và dấu gạch dưới thôi nhé."
+
+#~ msgid "profile"
+#~ msgstr "Trang cá nhân"

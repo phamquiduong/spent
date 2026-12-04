@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 14:35+0700\n"
+"POT-Creation-Date: 2026-12-05 00:30+0700\n"
 "PO-Revision-Date: 2026-12-04 14:36+0700\n"
 "Last-Translator: Translator <translator@example.com>\n"
 "Language-Team: Japanese <ja@li.org>\n"
@@ -32,6 +32,37 @@ msgstr "メールアドレス"
 #: account/models.py:20
 msgid "phone number"
 msgstr "電話番号"
+
+#: account/models.py:23 account/templates/account/pages/personal-info.html:36
+msgid "first name"
+msgstr ""
+
+#: account/models.py:24 account/templates/account/pages/personal-info.html:48
+msgid "last name"
+msgstr ""
+
+#: account/models.py:25 account/templates/account/pages/personal-info.html:42
+msgid "middle name"
+msgstr ""
+
+#: account/templates/account/pages/personal-info.html:6
+#: account/templates/account/pages/personal-info.html:15
+#: common/templates/components/nav.html:50
+msgid "personal info"
+msgstr ""
+
+#: account/templates/account/pages/personal-info.html:30
+msgid "full name"
+msgstr ""
+
+#: account/templates/account/pages/personal-info.html:64
+#: account/templates/account/pages/personal-info.html:70
+msgid "language"
+msgstr ""
+
+#: account/templates/account/pages/personal-info.html:82
+msgid "update"
+msgstr ""
 
 #: account/templates/account/pages/register.html:6
 msgid "register"
@@ -68,6 +99,10 @@ msgstr "すでにアカウントをお持ちですか？"
 msgid "login now"
 msgstr "今すぐログイン"
 
+#: account/views/personal_info.py:17
+msgid "update personal info success"
+msgstr ""
+
 #: account/views/register.py:16
 msgid "create account success"
 msgstr "アカウントを作成しました！"
@@ -82,7 +117,7 @@ msgstr "パスワードが正しくありません。"
 
 #: authentication/templates/auth/pages/login.html:6
 #: authentication/templates/auth/pages/login.html:33
-#: common/templates/components/nav.html:85
+#: common/templates/components/nav.html:68
 msgid "login"
 msgstr "ログイン"
 
@@ -110,11 +145,7 @@ msgstr "メニュー"
 msgid "home"
 msgstr "ホーム"
 
-#: common/templates/components/nav.html:69
-msgid "profile"
-msgstr "プロフィール"
-
-#: common/templates/components/nav.html:78
+#: common/templates/components/nav.html:61
 msgid "logout"
 msgstr "ログアウト"
 
@@ -133,3 +164,6 @@ msgstr "有効な国際電話番号を入力してください（例：+84123456
 #: common/validators.py:12
 msgid "usernames may only contain letters, numbers, and underscores"
 msgstr "ユーザー名には半角英数字とアンダースコア（_）が使えます。"
+
+#~ msgid "profile"
+#~ msgstr "プロフィール"

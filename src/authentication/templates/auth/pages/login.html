@@ -18,19 +18,19 @@
     {% csrf_token %}
 
     <div class="form-field mb-5">
-      <label for="inputUsername" class="form-label">{% trans "username" %}</label>
+      <label for="inputUsername" class="form-label">{% trans 'username' %}</label>
       <input type="text" class="form-control" id="inputUsername" name="username" value="{{ form.username.value|default:'' }}" required />
       {% include "components/field-error.html" with name="username" %}
     </div>
 
     <div class="form-field mb-9">
-      <label for="inputPassword" class="form-label">{% trans "password" %}</label>
+      <label for="inputPassword" class="form-label">{% trans 'password' %}</label>
       <input type="password" class="form-control" id="inputPassword" name="password" value="{{ form.password.value|default:'' }}" required />
       {% include "components/field-error.html" with name="password" %}
     </div>
 
     <div class="d-grid gap-2">
-      <button type="submit" class="theme-primary btn-solid">{% trans "login" %}</button>
+      <button type="submit" class="theme-primary btn-solid">{% trans 'login' %}</button>
     </div>
   </form>
 
