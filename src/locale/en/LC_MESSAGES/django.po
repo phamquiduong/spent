@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 07:07+0700\n"
+"POT-Creation-Date: 2026-12-04 13:08+0700\n"
 "PO-Revision-Date: 2026-12-04 06:57+0700\n"
 "Last-Translator: Translator <translator@example.com>\n"
 "Language-Team: English <en@li.org>\n"
@@ -34,7 +34,7 @@ msgid "phone number"
 msgstr "Phone number"
 
 #: account/templates/account/pages/register.html:6
-#: common/templates/components/nav.html:30
+#: common/templates/components/nav.html:55
 msgid "register"
 msgstr "Register"
 
@@ -58,6 +58,10 @@ msgstr "Confirm password"
 msgid "create account"
 msgstr "Create account"
 
+#: account/views/logout.py:10
+msgid "good bye"
+msgstr ""
+
 #: account/views/register.py:18
 msgid "create account success"
 msgstr "Account created successfully"
@@ -66,9 +70,17 @@ msgstr "Account created successfully"
 msgid "menu"
 msgstr "Menu"
 
-#: common/templates/components/nav.html:20 common/templates/pages/home.html:6
+#: common/templates/components/nav.html:21 common/templates/pages/home.html:6
 msgid "home"
 msgstr "Home"
+
+#: common/templates/components/nav.html:38
+msgid "profile"
+msgstr ""
+
+#: common/templates/components/nav.html:47
+msgid "logout"
+msgstr ""
 
 #: common/templates/components/toast.html:13
 msgid "success"
