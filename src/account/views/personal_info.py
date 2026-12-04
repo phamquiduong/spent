@@ -5,10 +5,12 @@ from django.shortcuts import redirect, render
 from django.utils.translation import gettext_lazy as _
 
 from account.forms.personal_info import PersonalInfoForm
+from authentication.decorators.auth import require_auth
 
 User = get_user_model()
 
 
+@require_auth
 def personal_info_view(request: HttpRequest) -> HttpResponse:
     form = PersonalInfoForm(request.POST or None, instance=request.user)
 
@@ -19,6 +21,6 @@ def personal_info_view(request: HttpRequest) -> HttpResponse:
 
     context = {
         "form": form,
-        "languages": User.Language,
+        "languages": User.Language,  # type:ignore
     }
     return render(request, "account/pages/personal-info.html", context)

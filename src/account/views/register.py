@@ -5,8 +5,10 @@ from django.shortcuts import redirect, render
 from django.utils.translation import gettext_lazy as _
 
 from account.forms.register import RegisterForm
+from authentication.decorators.auth import require_not_auth
 
 
+@require_not_auth
 def register_view(request: HttpRequest) -> HttpResponse:
     form = RegisterForm(request.POST or None)
 
