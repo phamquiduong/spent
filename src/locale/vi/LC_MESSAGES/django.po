@@ -1,0 +1,87 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 07:07+0700\n"
+"PO-Revision-Date: 2026-12-04 06:46+0700\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Vietnamese <vi@li.org>\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: account/forms/register.py:25
+msgid "passwords do not match."
+msgstr "Mật khẩu không khớp."
+
+#: account/forms/register.py:36
+msgid "this username is already taken, please choose another one."
+msgstr "Tên đăng nhập này đã được sử dụng, vui lòng chọn tên khác."
+
+#: account/models.py:18
+msgid "email address"
+msgstr "Địa chỉ email"
+
+#: account/models.py:20
+msgid "phone number"
+msgstr "Số điện thoại"
+
+#: account/templates/account/pages/register.html:6
+#: common/templates/components/nav.html:30
+msgid "register"
+msgstr "Đăng ký"
+
+#: account/templates/account/pages/register.html:15
+msgid "register new account"
+msgstr "Đăng ký tài khoản mới"
+
+#: account/templates/account/pages/register.html:21
+msgid "username"
+msgstr "Tên đăng nhập"
+
+#: account/templates/account/pages/register.html:27
+msgid "password"
+msgstr "Mật khẩu"
+
+#: account/templates/account/pages/register.html:39
+msgid "confirm password"
+msgstr "Xác nhận mật khẩu"
+
+#: account/templates/account/pages/register.html:45
+msgid "create account"
+msgstr "Tạo tài khoản"
+
+#: account/views/register.py:18
+msgid "create account success"
+msgstr "Tạo tài khoản thành công"
+
+#: common/templates/components/nav.html:13
+msgid "menu"
+msgstr "Menu"
+
+#: common/templates/components/nav.html:20 common/templates/pages/home.html:6
+msgid "home"
+msgstr "Trang chủ"
+
+#: common/templates/components/toast.html:13
+msgid "success"
+msgstr "Thành công"
+
+#: common/templates/components/toast.html:21
+msgid "error"
+msgstr "Lỗi"
+
+#: common/validators.py:6
+msgid "enter a valid international phone number (e.g. +84123456789)."
+msgstr "Nhập số điện thoại quốc tế hợp lệ (ví dụ: +84123456789)."
+
+#: common/validators.py:12
+msgid "usernames may only contain letters, numbers, and underscores"
+msgstr "Tên đăng nhập chỉ được chứa chữ cái, chữ số và dấu gạch dưới"

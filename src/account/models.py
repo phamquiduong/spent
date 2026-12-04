@@ -1,10 +1,17 @@
 from typing import ClassVar
 
 from django.contrib.auth.models import AbstractUser
+from django.contrib.auth.models import UserManager as AbstractUserManager
 from django.db import models
 from django.utils.translation import gettext_lazy as _
 
 from common.validators import phone_number_validator
+
+
+class UserManager(AbstractUserManager):
+    @classmethod
+    def normalize_email(cls, email):
+        return super().normalize_email(email) if email is not None else None
 
 
 class User(AbstractUser):
@@ -14,6 +21,8 @@ class User(AbstractUser):
     )
 
     REQUIRED_FIELDS: ClassVar[list] = []
+
+    objects = UserManager()
 
     class Meta:
         db_table = "users"

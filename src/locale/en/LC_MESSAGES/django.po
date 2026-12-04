@@ -1,0 +1,87 @@
+# ENGLISH TRANSLATIONS FOR PROJECT.
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Translator <translator@example.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 07:07+0700\n"
+"PO-Revision-Date: 2026-12-04 06:57+0700\n"
+"Last-Translator: Translator <translator@example.com>\n"
+"Language-Team: English <en@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: account/forms/register.py:25
+msgid "passwords do not match."
+msgstr "Passwords do not match."
+
+#: account/forms/register.py:36
+msgid "this username is already taken, please choose another one."
+msgstr "This username is already taken. Please choose another one."
+
+#: account/models.py:18
+msgid "email address"
+msgstr "Email address"
+
+#: account/models.py:20
+msgid "phone number"
+msgstr "Phone number"
+
+#: account/templates/account/pages/register.html:6
+#: common/templates/components/nav.html:30
+msgid "register"
+msgstr "Register"
+
+#: account/templates/account/pages/register.html:15
+msgid "register new account"
+msgstr "Register new account"
+
+#: account/templates/account/pages/register.html:21
+msgid "username"
+msgstr "Username"
+
+#: account/templates/account/pages/register.html:27
+msgid "password"
+msgstr "Password"
+
+#: account/templates/account/pages/register.html:39
+msgid "confirm password"
+msgstr "Confirm password"
+
+#: account/templates/account/pages/register.html:45
+msgid "create account"
+msgstr "Create account"
+
+#: account/views/register.py:18
+msgid "create account success"
+msgstr "Account created successfully"
+
+#: common/templates/components/nav.html:13
+msgid "menu"
+msgstr "Menu"
+
+#: common/templates/components/nav.html:20 common/templates/pages/home.html:6
+msgid "home"
+msgstr "Home"
+
+#: common/templates/components/toast.html:13
+msgid "success"
+msgstr "Success"
+
+#: common/templates/components/toast.html:21
+msgid "error"
+msgstr "Error"
+
+#: common/validators.py:6
+msgid "enter a valid international phone number (e.g. +84123456789)."
+msgstr "Enter a valid international phone number (e.g., +84123456789)."
+
+#: common/validators.py:12
+msgid "usernames may only contain letters, numbers, and underscores"
+msgstr "Usernames may only contain letters, numbers, and underscores."

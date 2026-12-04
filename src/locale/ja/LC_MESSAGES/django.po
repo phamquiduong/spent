@@ -1,0 +1,88 @@
+# JAPANESE TRANSLATIONS FOR PROJECT.
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Translator <translator@example.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 07:08+0700\n"
+"PO-Revision-Date: 2026-12-04 06:58+0700\n"
+"Last-Translator: Translator <translator@example.com>\n"
+"Language-Team: Japanese <ja@li.org>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: account/forms/register.py:25
+msgid "passwords do not match."
+msgstr "パスワードが一致しません。"
+
+#: account/forms/register.py:36
+msgid "this username is already taken, please choose another one."
+msgstr ""
+"このユーザー名はすでに使用されています。別のユーザー名を選択してください。"
+
+#: account/models.py:18
+msgid "email address"
+msgstr "メールアドレス"
+
+#: account/models.py:20
+msgid "phone number"
+msgstr "電話番号"
+
+#: account/templates/account/pages/register.html:6
+#: common/templates/components/nav.html:30
+msgid "register"
+msgstr "新規登録"
+
+#: account/templates/account/pages/register.html:15
+msgid "register new account"
+msgstr "新規アカウント登録"
+
+#: account/templates/account/pages/register.html:21
+msgid "username"
+msgstr "ユーザー名"
+
+#: account/templates/account/pages/register.html:27
+msgid "password"
+msgstr "パスワード"
+
+#: account/templates/account/pages/register.html:39
+msgid "confirm password"
+msgstr "パスワード（確認）"
+
+#: account/templates/account/pages/register.html:45
+msgid "create account"
+msgstr "アカウントを作成"
+
+#: account/views/register.py:18
+msgid "create account success"
+msgstr "アカウントの作成が完了しました。"
+
+#: common/templates/components/nav.html:13
+msgid "menu"
+msgstr "メニュー"
+
+#: common/templates/components/nav.html:20 common/templates/pages/home.html:6
+msgid "home"
+msgstr "ホーム"
+
+#: common/templates/components/toast.html:13
+msgid "success"
+msgstr "成功"
+
+#: common/templates/components/toast.html:21
+msgid "error"
+msgstr "エラー"
+
+#: common/validators.py:6
+msgid "enter a valid international phone number (e.g. +84123456789)."
+msgstr "有効な国際電話番号を入力してください（例：+84123456789）。"
+
+#: common/validators.py:12
+msgid "usernames may only contain letters, numbers, and underscores"
+msgstr "ユーザー名には半角英数字とアンダースコア（_）のみ使用できます。"
