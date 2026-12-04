@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 13:08+0700\n"
+"POT-Creation-Date: 2026-12-04 14:09+0700\n"
 "PO-Revision-Date: 2026-12-04 06:58+0700\n"
 "Last-Translator: Translator <translator@example.com>\n"
 "Language-Team: Japanese <ja@li.org>\n"
@@ -35,19 +35,21 @@ msgid "phone number"
 msgstr "電話番号"
 
 #: account/templates/account/pages/register.html:6
-#: common/templates/components/nav.html:55
 msgid "register"
 msgstr "新規登録"
 
 #: account/templates/account/pages/register.html:15
+#: authentication/templates/auth/pages/login.html:40
 msgid "register new account"
 msgstr "新規アカウント登録"
 
 #: account/templates/account/pages/register.html:21
+#: authentication/templates/auth/pages/login.html:21
 msgid "username"
 msgstr "ユーザー名"
 
 #: account/templates/account/pages/register.html:27
+#: authentication/templates/auth/pages/login.html:27
 msgid "password"
 msgstr "パスワード"
 
@@ -59,27 +61,67 @@ msgstr "パスワード（確認）"
 msgid "create account"
 msgstr "アカウントを作成"
 
-#: account/views/logout.py:10
-msgid "good bye"
+#: account/templates/account/pages/register.html:52
+#, fuzzy
+#| msgid "create account"
+msgid "already have an account"
+msgstr "アカウントを作成"
+
+#: account/templates/account/pages/register.html:52
+msgid "login now"
 msgstr ""
 
-#: account/views/register.py:18
+#: account/views/register.py:16
 msgid "create account success"
 msgstr "アカウントの作成が完了しました。"
 
-#: common/templates/components/nav.html:13
+#: authentication/forms/login.py:22
+msgid "username does not exist"
+msgstr ""
+
+#: authentication/forms/login.py:30
+msgid "password is incorrect"
+msgstr ""
+
+#: authentication/templates/auth/pages/login.html:6
+#: authentication/templates/auth/pages/login.html:33
+#: common/templates/components/nav.html:65
+msgid "login"
+msgstr ""
+
+#: authentication/templates/auth/pages/login.html:15
+msgid "welcome back to system"
+msgstr ""
+
+#: authentication/templates/auth/pages/login.html:40
+#, fuzzy
+#| msgid "create account"
+msgid "not have account"
+msgstr "アカウントを作成"
+
+#: authentication/views/login.py:15
+#, fuzzy
+#| msgid "success"
+msgid "login success"
+msgstr "成功"
+
+#: authentication/views/logout.py:10
+msgid "good bye"
+msgstr ""
+
+#: common/templates/components/nav.html:14
 msgid "menu"
 msgstr "メニュー"
 
-#: common/templates/components/nav.html:21 common/templates/pages/home.html:6
+#: common/templates/components/nav.html:22 common/templates/pages/home.html:6
 msgid "home"
 msgstr "ホーム"
 
-#: common/templates/components/nav.html:38
+#: common/templates/components/nav.html:49
 msgid "profile"
 msgstr ""
 
-#: common/templates/components/nav.html:47
+#: common/templates/components/nav.html:58
 msgid "logout"
 msgstr ""
 
@@ -87,7 +129,7 @@ msgstr ""
 msgid "success"
 msgstr "成功"
 
-#: common/templates/components/toast.html:21
+#: common/templates/components/toast.html:22
 msgid "error"
 msgstr "エラー"
 

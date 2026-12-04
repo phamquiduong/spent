@@ -12,7 +12,7 @@
 
 {% block main %}
 <div class="container bg-1 mt-9 p-9 rounded border shadow" style="max-width: 35rem">
-  <h4 class="text-center mb-9">{% trans "register new account" %}</h4>
+  <h4 class="text-center mb-9 mt-5">{% trans "register new account" %}</h4>
 
   <form method="post">
     {% csrf_token %}
@@ -45,5 +45,11 @@
       <button type="submit" class="theme-primary btn-solid btn-styled">{% trans "create account" %}</button>
     </div>
   </form>
+
+  <hr class="my-9">
+
+  <div class="text-end fs-sm mb-5">
+    {% trans 'already have an account' %} <a href="{% url 'auth-login' %}">{% trans 'login now' %}</a>
+  </div>
 </div>
 {% endblock main %}
