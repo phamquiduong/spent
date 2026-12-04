@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 14:09+0700\n"
-"PO-Revision-Date: 2026-12-04 06:58+0700\n"
+"POT-Creation-Date: 2026-12-04 14:35+0700\n"
+"PO-Revision-Date: 2026-12-04 14:36+0700\n"
 "Last-Translator: Translator <translator@example.com>\n"
 "Language-Team: Japanese <ja@li.org>\n"
 "Language: ja\n"
@@ -23,8 +23,7 @@ msgstr "パスワードが一致しません。"
 
 #: account/forms/register.py:36
 msgid "this username is already taken, please choose another one."
-msgstr ""
-"このユーザー名はすでに使用されています。別のユーザー名を選択してください。"
+msgstr "このユーザー名はすでに使われています。別の名前をお試しください。"
 
 #: account/models.py:18
 msgid "email address"
@@ -62,52 +61,46 @@ msgid "create account"
 msgstr "アカウントを作成"
 
 #: account/templates/account/pages/register.html:52
-#, fuzzy
-#| msgid "create account"
 msgid "already have an account"
-msgstr "アカウントを作成"
+msgstr "すでにアカウントをお持ちですか？"
 
 #: account/templates/account/pages/register.html:52
 msgid "login now"
-msgstr ""
+msgstr "今すぐログイン"
 
 #: account/views/register.py:16
 msgid "create account success"
-msgstr "アカウントの作成が完了しました。"
+msgstr "アカウントを作成しました！"
 
 #: authentication/forms/login.py:22
 msgid "username does not exist"
-msgstr ""
+msgstr "このユーザー名は見つかりませんでした。"
 
 #: authentication/forms/login.py:30
 msgid "password is incorrect"
-msgstr ""
+msgstr "パスワードが正しくありません。"
 
 #: authentication/templates/auth/pages/login.html:6
 #: authentication/templates/auth/pages/login.html:33
-#: common/templates/components/nav.html:65
+#: common/templates/components/nav.html:85
 msgid "login"
-msgstr ""
+msgstr "ログイン"
 
 #: authentication/templates/auth/pages/login.html:15
 msgid "welcome back to system"
-msgstr ""
+msgstr "おかえりなさい！"
 
 #: authentication/templates/auth/pages/login.html:40
-#, fuzzy
-#| msgid "create account"
 msgid "not have account"
-msgstr "アカウントを作成"
+msgstr "アカウントをお持ちでないですか？"
 
 #: authentication/views/login.py:15
-#, fuzzy
-#| msgid "success"
 msgid "login success"
-msgstr "成功"
+msgstr "ログインしました！"
 
 #: authentication/views/logout.py:10
 msgid "good bye"
-msgstr ""
+msgstr "またのご利用をお待ちしております！"
 
 #: common/templates/components/nav.html:14
 msgid "menu"
@@ -117,17 +110,17 @@ msgstr "メニュー"
 msgid "home"
 msgstr "ホーム"
 
-#: common/templates/components/nav.html:49
+#: common/templates/components/nav.html:69
 msgid "profile"
-msgstr ""
+msgstr "プロフィール"
 
-#: common/templates/components/nav.html:58
+#: common/templates/components/nav.html:78
 msgid "logout"
-msgstr ""
+msgstr "ログアウト"
 
 #: common/templates/components/toast.html:13
 msgid "success"
-msgstr "成功"
+msgstr "完了"
 
 #: common/templates/components/toast.html:22
 msgid "error"
@@ -139,4 +132,4 @@ msgstr "有効な国際電話番号を入力してください（例：+84123456
 
 #: common/validators.py:12
 msgid "usernames may only contain letters, numbers, and underscores"
-msgstr "ユーザー名には半角英数字とアンダースコア（_）のみ使用できます。"
+msgstr "ユーザー名には半角英数字とアンダースコア（_）が使えます。"
