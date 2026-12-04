@@ -15,6 +15,7 @@ def login_view(request: HttpRequest) -> HttpResponse:
     if form.is_valid():
         login(request, form.user)
         messages.success(request, _("login success"))
+        form.user.notification.send(_("you just signed in to spent—wasn’t you? let us know right away."))  # type:ignore
         return redirect("home")
 
     return render(request, "auth/pages/login.html", {"form": form})

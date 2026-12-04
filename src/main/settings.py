@@ -21,6 +21,7 @@ INSTALLED_APPS = [
     "common",
     "account",
     "authentication",
+    "notification",
 ]
 
 MIDDLEWARE = [

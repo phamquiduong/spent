@@ -9,4 +9,11 @@ User = get_user_model()
 class PersonalInfoForm(forms.ModelForm):
     class Meta:
         model = User
-        fields: ClassVar[list[str]] = ["first_name", "last_name", "middle_name", "language"]
+        fields: ClassVar[list[str]] = [
+            "first_name",
+            "last_name",
+            "middle_name",
+            "language",
+            "telegram_bot_token",
+            "telegram_chat_id",
+        ]
