@@ -1,3 +1,8 @@
 html {
   font-size: 14px;
 }
+
+.menu {
+  --bs-menu-font-size: 1rem;
+  --bs-menu-item-padding-y: 0.5rem;
+}

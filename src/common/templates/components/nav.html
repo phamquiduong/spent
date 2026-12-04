@@ -34,7 +34,7 @@
               {% csrf_token %}
               <input type="hidden" name="next" value="{{ request.get_full_path }}">
 
-              <button class="btn-outline theme-secondary btn-styled me-4" type="button" data-bs-toggle="menu" aria-expanded="false">
+              <button class="btn-outline theme-secondary me-4 px-5" type="button" data-bs-toggle="menu" aria-expanded="false">
                 {{ CURRENT_LANGUAGE }}
               </button>
               <div class="menu">
@@ -48,7 +48,7 @@
           </li>
 
           <li class="nav-item">
-            <button id="theme-toggle" type="button" class="btn-outline theme-secondary btn-styled me-4">
+            <button id="theme-toggle" type="button" class="btn-outline theme-secondary me-4 px-5">
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
                 <path d="M6.225 1.227A7.5 7.5 0 0 1 10.5 8a7.5 7.5 0 0 1-4.275 6.773 7 7 0 1 0 0-13.546M4.187.966a8 8 0 1 1 7.627 14.069A8 8 0 0 1 4.186.964z" />
               </svg>
@@ -59,7 +59,7 @@
 
           {% if user.is_authenticated %}
           <li class="nav-item">
-            <button class="btn-outline theme-info btn-styled" type="button" data-bs-toggle="menu" aria-expanded="false">
+            <button class="btn-outline theme-primary px-5" type="button" data-bs-toggle="menu" aria-expanded="false">
               {{ user.username }}
               <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor" class="bi bi-chevron-down" viewBox="0 0 16 16">
                 <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708" />
@@ -70,7 +70,7 @@
               <hr class="menu-divider">
               <form action="{% url 'auth-logout' %}" method="post">
                 {% csrf_token %}
-                <button type="submit" class="btn btn-link theme-danger menu-item">
+                <button type="submit" class="theme-danger menu-item">
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-right" viewBox="0 0 16 16">
                     <path fill-rule="evenodd" d="M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0z" />
                     <path fill-rule="evenodd" d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708z" />
@@ -82,7 +82,7 @@
           </li>
           {% else %}
           <li class="nav-item">
-            <button type="button" class="{% if path == 'account-register' %}active{% endif %} btn-outline theme-primary btn-styled" onclick="window.location.href=`{% url 'auth-login' %}`;">{% trans 'login' %}</button>
+            <button type="button" class="{% if path == 'account-register' %}active{% endif %} btn-outline theme-primary" onclick="window.location.href=`{% url 'auth-login' %}`;">{% trans 'login' %}</button>
           </li>
           {% endif %}
         </ul>
