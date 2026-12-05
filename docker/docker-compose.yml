@@ -4,7 +4,7 @@ services:
       context: ..
       dockerfile: docker/django/Dockerfile
     environment:
-      PYTHONUNBUFFERED: 1
+
       # Django
       SECRET_KEY: ${SECRET_KEY}
       DEBUG: ${DEBUG}
@@ -22,6 +22,16 @@ services:
       - ../src:/src
       - ../static:/static
     command: [ "uv", "run", "python", "manage.py", "runserver", "0.0.0.0:8000" ]
+    restart: always
+
+  celery:
+    build:
+      context: ..
+      dockerfile: docker/celery/Dockerfile
+    environment:
+      REDIS_URL: redis://:${REDIS_PASS}@redis:6379
+    volumes:
+      - ../src:/src
     restart: always
 
   cloudflared:

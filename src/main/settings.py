@@ -3,12 +3,15 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-SECRET_KEY = os.environ["SECRET_KEY"]
+SECRET_KEY = os.getenv("SECRET_KEY")
 
-DEBUG = os.environ["DEBUG"].lower() == "true"
+DEBUG = os.getenv("DEBUG", "true").lower() == "true"
 
-ALLOWED_HOSTS = os.environ["ALLOWED_HOSTS"].split(",") if os.environ["ALLOWED_HOSTS"] else []
-CSRF_TRUSTED_ORIGINS = os.environ["CSRF_TRUSTED_ORIGINS"].split(",") if os.environ["CSRF_TRUSTED_ORIGINS"] else []
+_allowed_hosts = os.getenv("ALLOWED_HOSTS")
+ALLOWED_HOSTS = _allowed_hosts.split(",") if _allowed_hosts else []
+
+_csrf_trusted_origins = os.getenv("CSRF_TRUSTED_ORIGINS")
+CSRF_TRUSTED_ORIGINS = _csrf_trusted_origins.split(",") if _csrf_trusted_origins else []
 
 INSTALLED_APPS = [
     "django.contrib.admin",
@@ -58,20 +61,23 @@ WSGI_APPLICATION = "main.wsgi.application"
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.postgresql",
-        "HOST": os.environ["DB_HOST"],
-        "PORT": os.environ["DB_PORT"],
-        "USER": os.environ["DB_USER"],
-        "PASSWORD": os.environ["DB_PASS"],
-        "NAME": os.environ["DB_NAME"],
+        "HOST": os.getenv("DB_HOST"),
+        "PORT": os.getenv("DB_PORT"),
+        "USER": os.getenv("DB_USER"),
+        "PASSWORD": os.getenv("DB_PASS"),
+        "NAME": os.getenv("DB_NAME"),
     }
 }
 
+_redis_url = os.getenv("REDIS_URL")
 CACHES = {
     "default": {
         "BACKEND": "django.core.cache.backends.redis.RedisCache",
-        "LOCATION": os.environ["REDIS_URL"],
+        "LOCATION": f"{_redis_url}/0",
     }
 }
+
+CELERY_BROKER_URL = f"{_redis_url}/1"
 
 SESSION_ENGINE = "django.contrib.sessions.backends.cache"
 
