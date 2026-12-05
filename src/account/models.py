@@ -22,6 +22,8 @@ class User(AbstractUser):
         _("phone number"), max_length=16, unique=True, null=True, blank=True, validators=[phone_number_validator]
     )
 
+    last_password_change = models.DateTimeField(auto_now_add=True)
+
     first_name = models.CharField(_("first name"), max_length=150, blank=True, null=True)
     last_name = models.CharField(_("last name"), max_length=150, blank=True, null=True)
     middle_name = models.CharField(_("middle name"), max_length=150, blank=True, null=True)
