@@ -4,7 +4,6 @@ services:
       context: ..
       dockerfile: docker/django/Dockerfile
     environment:
-
       # Django
       SECRET_KEY: ${SECRET_KEY}
       DEBUG: ${DEBUG}
