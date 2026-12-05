@@ -1,12 +1,8 @@
-import logging
 import re
 from typing import override
 
-import httpx
-
 from notification.services.base import BaseProvider
-
-_logger = logging.getLogger(__name__)
+from notification.tasks import call_post
 
 
 class TelegramProvider(BaseProvider):
@@ -30,10 +26,5 @@ class TelegramProvider(BaseProvider):
 
     @override
     def send(self, message: str) -> None:
-        try:
-            response = httpx.post(
-                self._telegram_url, json={"chat_id": self._chat_id, "text": message, "parse_mode": "HTML"}
-            )
-            response.raise_for_status()
-        except httpx.HTTPError:
-            _logger.exception("Send Telegram message error")
+        json = {"chat_id": self._chat_id, "text": message, "parse_mode": "HTML"}
+        call_post.delay(url=self._telegram_url, json=json)

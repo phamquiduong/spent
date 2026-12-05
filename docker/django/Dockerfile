@@ -1,6 +1,8 @@
 FROM python:3.15-slim
 COPY --from=docker.io/astral/uv:latest /uv /uvx /bin/
 
+ENV PYTHONUNBUFFERED=1
+
 RUN apt-get update \
     && apt-get install -y --no-install-recommends gettext \
     && rm -rf /var/lib/apt/lists/*
