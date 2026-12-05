@@ -10,6 +10,7 @@ class PersonalInfoForm(forms.ModelForm):
     class Meta:
         model = User
         fields: ClassVar[list[str]] = [
+            "username",
             "first_name",
             "last_name",
             "middle_name",
