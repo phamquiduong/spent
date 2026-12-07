@@ -8,34 +8,10 @@
 
 <br>
 
-## Some Scripts
+## Run Docker compose
 
-> Run docker
+> Install Docker Desktop: https://www.docker.com/products/docker-desktop/
 >
 > ```powershell
 > .\scripts\run.bat
-> ```
-
-> Rebuild Django
->
-> ```powershell
-> .\scripts\django.bat
-> ```
-
-> Migrate
->
-> ```powershell
-> .\scripts\migrate.bat
-> ```
-
-> Collect static files
->
-> ```powershell
-> .\scripts\collect-static.bat
-> ```
-
-> Create super user
->
-> ```powershell
-> .\scripts\create-superuser.bat
 > ```
