@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-06 01:25+0700\n"
-"PO-Revision-Date: 2026-12-06 01:26+0700\n"
+"POT-Creation-Date: 2026-12-08 03:12+0700\n"
+"PO-Revision-Date: 2026-12-08 03:13+0700\n"
 "Last-Translator: \n"
 "Language-Team: English\n"
 "Language: en\n"
@@ -12,17 +12,17 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "current password is incorrect"
+msgid "current password incorrect"
 msgstr "Current password is incorrect"
 
-msgid "new password matches the current password"
-msgstr "New password matches the current password"
+msgid "password same as current"
+msgstr "New password cannot be the same as the current password"
 
-msgid "passwords do not match."
-msgstr "Passwords do not match."
+msgid "password mismatch"
+msgstr "Passwords do not match"
 
-msgid "this username is already taken, please choose another one."
-msgstr "This username is already taken, please choose another one."
+msgid "username taken"
+msgstr "This username is already taken. Please choose another one"
 
 msgid "email address"
 msgstr "Email address"
@@ -42,6 +42,27 @@ msgstr "Middle name"
 msgid "change password"
 msgstr "Change password"
 
+msgid "last changed"
+msgstr "Last changed"
+
+msgid "full name"
+msgstr "Full name"
+
+msgid "language"
+msgstr "Language"
+
+msgid "telegram"
+msgstr "Telegram"
+
+msgid "telegram bot token"
+msgstr "Telegram bot token"
+
+msgid "telegram chat id"
+msgstr "Telegram chat ID"
+
+msgid "username"
+msgstr "Username"
+
 msgid "back to personal info"
 msgstr "Back to personal info"
 
@@ -60,27 +81,6 @@ msgstr "Update"
 msgid "personal info"
 msgstr "Personal info"
 
-msgid "username"
-msgstr "Username"
-
-msgid "last change"
-msgstr "Last change"
-
-msgid "full name"
-msgstr "Full name"
-
-msgid "language"
-msgstr "Language"
-
-msgid "telegram"
-msgstr "Telegram"
-
-msgid "telegram bot token"
-msgstr "Telegram bot token"
-
-msgid "telegram chat id"
-msgstr "Telegram chat ID"
-
 msgid "register"
 msgstr "Register"
 
@@ -91,48 +91,48 @@ msgid "create account"
 msgstr "Create account"
 
 msgid "already have an account"
-msgstr "Already have an account"
+msgstr "Already have an account?"
 
 msgid "login now"
-msgstr "Login now"
+msgstr "Log in now"
 
-msgid "change password success"
+msgid "password changed"
 msgstr "Password changed successfully"
 
-msgid "update personal info success"
+msgid "personal info updated"
 msgstr "Personal info updated successfully"
 
-msgid "create account success"
+msgid "account created"
 msgstr "Account created successfully"
 
-msgid "you must login"
-msgstr "You must log in"
+msgid "login required"
+msgstr "Please log in to continue"
 
-msgid "you already login"
+msgid "already logged in"
 msgstr "You are already logged in"
 
-msgid "username does not exist"
+msgid "username not found"
 msgstr "Username does not exist"
 
-msgid "password is incorrect"
+msgid "password incorrect"
 msgstr "Password is incorrect"
 
 msgid "login"
-msgstr "Login"
+msgstr "Log in"
 
-msgid "welcome back to system"
-msgstr "Welcome back to the system"
+msgid "welcome back"
+msgstr "Welcome back"
 
-msgid "not have account"
-msgstr "Don't have an account"
+msgid "no account"
+msgstr "Don't have an account?"
 
 msgid "login success"
 msgstr "Logged in successfully"
 
-msgid "you just signed in to spent—wasn’t you? let us know right away."
-msgstr "You just signed in to Spent—wasn’t you? Let us know right away."
+msgid "suspicious login alert"
+msgstr "You just signed in to Spent—wasn't you? Let us know right away."
 
-msgid "good bye"
+msgid "goodbye"
 msgstr "Goodbye"
 
 msgid "menu"
@@ -142,7 +142,7 @@ msgid "home"
 msgstr "Home"
 
 msgid "logout"
-msgstr "Logout"
+msgstr "Log out"
 
 msgid "success"
 msgstr "Success"
@@ -153,8 +153,8 @@ msgstr "Warning"
 msgid "error"
 msgstr "Error"
 
-msgid "enter a valid international phone number (e.g. +84123456789)."
-msgstr "Enter a valid international phone number (e.g. +84123456789)."
+msgid "invalid international phone"
+msgstr "Enter a valid international phone number (e.g. +84123456789)"
 
-msgid "usernames may only contain letters, numbers, and underscores"
+msgid "invalid username format"
 msgstr "Usernames may only contain letters, numbers, and underscores"

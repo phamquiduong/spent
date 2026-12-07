@@ -19,7 +19,7 @@ def login_view(request: HttpRequest) -> HttpResponse:
 
         messages.success(request, _("login success"))
 
-        msg = _("you just signed in to spent—wasn’t you? let us know right away.")
+        msg = _("suspicious login alert")
         msg = str(msg)
 
         if user.email and user.email_verified:

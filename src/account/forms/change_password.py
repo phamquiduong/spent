@@ -19,7 +19,7 @@ class ChangePasswordForm(forms.Form):
         current_password = self.cleaned_data.get("current_password")
 
         if current_password and not self._user.check_password(current_password):
-            raise forms.ValidationError(_("current password is incorrect"))
+            raise forms.ValidationError(_("current password incorrect"))
 
         return current_password
 
@@ -28,7 +28,7 @@ class ChangePasswordForm(forms.Form):
         password = self.cleaned_data.get("password")
 
         if current_password and current_password == password:
-            raise forms.ValidationError(_("new password matches the current password"))
+            raise forms.ValidationError(_("password same as current"))
 
         return password
 
@@ -38,7 +38,7 @@ class ChangePasswordForm(forms.Form):
         password2 = self.cleaned_data.get("password2")
 
         if current_password and password and password != password2:
-            raise forms.ValidationError(_("passwords do not match."))
+            raise forms.ValidationError(_("password mismatch"))
 
         return password2
 

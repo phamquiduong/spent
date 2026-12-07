@@ -14,7 +14,7 @@ def personal_info_view(request: HttpRequest) -> HttpResponse:
 
     if form.is_valid():
         form.save()
-        messages.success(request, _("update personal info success"))
+        messages.success(request, _("personal info updated"))
         return redirect("account-personal-info")
 
     context = {
