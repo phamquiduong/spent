@@ -3,6 +3,7 @@ from abc import ABC, abstractmethod
 from django.template.loader import render_to_string
 from pydantic import BaseModel
 
+from notification.models import SendMailHistory
 from notification.tasks import send_mail
 
 
@@ -36,4 +37,6 @@ class BaseMailService(ABC):
 
         html_content = render_to_string(self._template, context_dict)
 
-        send_mail.delay(subject=self._subject, html_content=html_content, to=to)
+        history = SendMailHistory.objects.create(subject=self._subject, html_content=html_content, to=to)
+
+        send_mail.delay(task_id=str(history.id))

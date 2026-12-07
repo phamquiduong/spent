@@ -1,6 +1,7 @@
 import re
 from typing import override
 
+from notification.models import CallAPIHistory
 from notification.services.base import BaseProvider
 from notification.tasks import call_post
 
@@ -24,5 +25,6 @@ class TelegramProvider(BaseProvider):
 
     @override
     def send(self, message: str) -> None:
-        json = {"chat_id": self._chat_id, "text": message, "parse_mode": "HTML"}
-        call_post.delay(url=self._telegram_url, json=json)
+        request = {"chat_id": self._chat_id, "text": message, "parse_mode": "HTML"}
+        history = CallAPIHistory.objects.create(url=self._telegram_url, request=request)
+        call_post.delay(task_id=str(history.id))

@@ -19,11 +19,13 @@ def login_view(request: HttpRequest) -> HttpResponse:
 
         messages.success(request, _("login success"))
 
-        if user.email:
-            LoginMailService().send(to=user.email, context=LoginMailContext(username=user.username))
-
         msg = _("you just signed in to spent—wasn’t you? let us know right away.")
-        user.notification.send(str(msg))
+        msg = str(msg)
+
+        if user.email:
+            LoginMailService().send(to=user.email, context=LoginMailContext(username=user.username, message=msg))
+
+        user.notification.send(msg)
 
         return redirect("home")
 

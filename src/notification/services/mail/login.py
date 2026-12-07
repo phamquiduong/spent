@@ -5,6 +5,7 @@ from notification.services.base import BaseMailService
 
 class LoginMailContext(BaseModel):
     username: str
+    message: str
 
 
 class LoginMailService(BaseMailService):
