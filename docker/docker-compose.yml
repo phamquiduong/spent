@@ -21,6 +21,9 @@ services:
       - ../src:/src
       - ../static:/static
     command: [ "uv", "run", "python", "manage.py", "runserver", "0.0.0.0:8000" ]
+    depends_on:
+      - postgresql
+      - redis
     restart: always
 
   celery:
@@ -28,7 +31,15 @@ services:
       context: ..
       dockerfile: docker/celery/Dockerfile
     environment:
+      # Database
+      DB_HOST: postgresql
+      DB_PORT: 5432
+      DB_USER: ${PG_USER}
+      DB_PASS: ${PG_PASS}
+      DB_NAME: ${PG_DB}
+      # Redis
       REDIS_URL: redis://:${REDIS_PASS}@redis:6379
+      # Mail
       MAIL_HOST: ${MAIL_HOST}
       MAIL_PORT: ${MAIL_PORT}
       MAIL_USER: ${MAIL_USER}
@@ -36,6 +47,8 @@ services:
       FROM_EMAIL: ${FROM_EMAIL}
     volumes:
       - ../src:/src
+    depends_on:
+      - redis
     restart: always
 
   cloudflared:
@@ -52,6 +65,8 @@ services:
     volumes:
       - ./nginx/default.conf:/etc/nginx/conf.d/default.conf
       - ../static:/app/static
+    depends_on:
+      - django
     restart: always
 
   postgresql:
