@@ -15,7 +15,7 @@ def register_view(request: HttpRequest) -> HttpResponse:
     if form.is_valid():
         user = form.save()
         if user:
-            messages.success(request, _("create account success"))
+            messages.success(request, _("account created"))
             login(request, user)
             return redirect("home")
 

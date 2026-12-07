@@ -20,7 +20,7 @@ class RegisterForm(forms.Form):
         password2 = self.cleaned_data.get("password2")
 
         if password and password != password2:
-            raise forms.ValidationError(_("passwords do not match."))
+            raise forms.ValidationError(_("password mismatch"))
 
         return password2
 
@@ -31,4 +31,4 @@ class RegisterForm(forms.Form):
                 password=self.cleaned_data["password"],
             )
         except IntegrityError:
-            self.add_error("username", _("this username is already taken, please choose another one."))
+            self.add_error("username", _("username taken"))

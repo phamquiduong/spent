@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-06 01:25+0700\n"
-"PO-Revision-Date: 2026-12-06 01:26+0700\n"
+"POT-Creation-Date: 2026-12-08 03:12+0700\n"
+"PO-Revision-Date: 2026-12-08 03:13+0700\n"
 "Last-Translator: \n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -12,17 +12,17 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-msgid "current password is incorrect"
+msgid "current password incorrect"
 msgstr "現在のパスワードが正しくありません"
 
-msgid "new password matches the current password"
-msgstr "新しいパスワードが現在のパスワードと一致しています"
+msgid "password same as current"
+msgstr "新しいパスワードは現在のパスワードと異なるものを設定してください"
 
-msgid "passwords do not match."
-msgstr "パスワードが一致しません。"
+msgid "password mismatch"
+msgstr "確認用パスワードが一致しません"
 
-msgid "this username is already taken, please choose another one."
-msgstr "このユーザー名はすでに使用されています。別のユーザー名を選択してください。"
+msgid "username taken"
+msgstr "このユーザー名は既に使用されています。別のユーザー名を入力してください"
 
 msgid "email address"
 msgstr "メールアドレス"
@@ -40,31 +40,10 @@ msgid "middle name"
 msgstr "ミドルネーム"
 
 msgid "change password"
-msgstr "パスワードの変更"
+msgstr "パスワード変更"
 
-msgid "back to personal info"
-msgstr "個人情報に戻る"
-
-msgid "current password"
-msgstr "現在のパスワード"
-
-msgid "password"
-msgstr "パスワード"
-
-msgid "confirm password"
-msgstr "パスワード（確認）"
-
-msgid "update"
-msgstr "更新"
-
-msgid "personal info"
-msgstr "個人情報"
-
-msgid "username"
-msgstr "ユーザー名"
-
-msgid "last change"
-msgstr "最終変更"
+msgid "last changed"
+msgstr "最終更新日時"
 
 msgid "full name"
 msgstr "氏名"
@@ -81,59 +60,80 @@ msgstr "Telegram Bot トークン"
 msgid "telegram chat id"
 msgstr "Telegram チャットID"
 
+msgid "username"
+msgstr "ユーザー名"
+
+msgid "back to personal info"
+msgstr "プロフィールに戻る"
+
+msgid "current password"
+msgstr "現在のパスワード"
+
+msgid "password"
+msgstr "パスワード"
+
+msgid "confirm password"
+msgstr "パスワード（確認）"
+
+msgid "update"
+msgstr "更新"
+
+msgid "personal info"
+msgstr "プロフィール"
+
 msgid "register"
-msgstr "登録"
+msgstr "新規登録"
 
 msgid "register new account"
 msgstr "新規アカウント登録"
 
 msgid "create account"
-msgstr "アカウント作成"
+msgstr "アカウントを作成"
 
 msgid "already have an account"
-msgstr "すでにアカウントをお持ちですか"
+msgstr "既にアカウントをお持ちの方"
 
 msgid "login now"
 msgstr "今すぐログイン"
 
-msgid "change password success"
+msgid "password changed"
 msgstr "パスワードを変更しました"
 
-msgid "update personal info success"
-msgstr "個人情報を更新しました"
+msgid "personal info updated"
+msgstr "プロフィールを更新しました"
 
-msgid "create account success"
+msgid "account created"
 msgstr "アカウントを作成しました"
 
-msgid "you must login"
-msgstr "ログインが必要です"
+msgid "login required"
+msgstr "続行するにはログインが必要です"
 
-msgid "you already login"
-msgstr "すでにログインしています"
+msgid "already logged in"
+msgstr "既にログインしています"
 
-msgid "username does not exist"
-msgstr "ユーザー名が存在しません"
+msgid "username not found"
+msgstr "ユーザー名が見つかりません"
 
-msgid "password is incorrect"
+msgid "password incorrect"
 msgstr "パスワードが正しくありません"
 
 msgid "login"
 msgstr "ログイン"
 
-msgid "welcome back to system"
+msgid "welcome back"
 msgstr "おかえりなさい"
 
-msgid "not have account"
+msgid "no account"
 msgstr "アカウントをお持ちでない方"
 
 msgid "login success"
 msgstr "ログインしました"
 
-msgid "you just signed in to spent—wasn’t you? let us know right away."
-msgstr "Spent にログインされました。お心当たりがない場合はすぐにお知らせください。"
+msgid "suspicious login alert"
+msgstr "Spentへのログインが検出されました。お心当たりがない場合は、直ちにご連絡ください。"
 
-msgid "good bye"
-msgstr "さようなら"
+msgid "goodbye"
+msgstr "ログアウトしました。ご利用ありがとうございました"
 
 msgid "menu"
 msgstr "メニュー"
@@ -153,8 +153,8 @@ msgstr "警告"
 msgid "error"
 msgstr "エラー"
 
-msgid "enter a valid international phone number (e.g. +84123456789)."
-msgstr "有効な国際電話番号を入力してください（例: +84123456789）。"
+msgid "invalid international phone"
+msgstr "有効な国際電話番号を入力してください（例：+819012345678）"
 
-msgid "usernames may only contain letters, numbers, and underscores"
-msgstr "ユーザー名には半角英数字とアンダースコアのみ使用できます"
+msgid "invalid username format"
+msgstr "ユーザー名は半角英数字とアンダースコア（_）のみ使用できます"

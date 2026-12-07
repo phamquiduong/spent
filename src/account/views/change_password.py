@@ -15,7 +15,7 @@ def change_password_view(request: HttpRequest) -> HttpResponse:
     if form.is_valid():
         user = form.save()
         login(request, user)
-        messages.success(request, _("change password success"))
+        messages.success(request, _("password changed"))
         return redirect("account-personal-info")
 
     return render(request, "account/pages/change-password.html", {"form": form})

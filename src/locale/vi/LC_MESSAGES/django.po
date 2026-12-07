@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-06 01:25+0700\n"
-"PO-Revision-Date: 2026-12-06 01:27+0700\n"
+"POT-Creation-Date: 2026-12-08 03:12+0700\n"
+"PO-Revision-Date: 2026-12-08 03:12+0700\n"
 "Last-Translator: \n"
 "Language-Team: Vietnamese\n"
 "Language: vi\n"
@@ -12,17 +12,17 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-msgid "current password is incorrect"
-msgstr "Mật khẩu hiện tại không chính xác"
+msgid "current password incorrect"
+msgstr "Mật khẩu hiện tại không đúng"
 
-msgid "new password matches the current password"
-msgstr "Mật khẩu mới trùng với mật khẩu hiện tại"
+msgid "password same as current"
+msgstr "Mật khẩu mới không được trùng với mật khẩu hiện tại"
 
-msgid "passwords do not match."
-msgstr "Mật khẩu không khớp."
+msgid "password mismatch"
+msgstr "Mật khẩu xác nhận không khớp"
 
-msgid "this username is already taken, please choose another one."
-msgstr "Tên đăng nhập này đã được sử dụng, vui lòng chọn tên khác."
+msgid "username taken"
+msgstr "Tên đăng nhập này đã được sử dụng, vui lòng chọn tên khác"
 
 msgid "email address"
 msgstr "Địa chỉ email"
@@ -42,6 +42,27 @@ msgstr "Tên đệm"
 msgid "change password"
 msgstr "Đổi mật khẩu"
 
+msgid "last changed"
+msgstr "Cập nhật lần cuối"
+
+msgid "full name"
+msgstr "Họ và tên"
+
+msgid "language"
+msgstr "Ngôn ngữ"
+
+msgid "telegram"
+msgstr "Telegram"
+
+msgid "telegram bot token"
+msgstr "Token bot Telegram"
+
+msgid "telegram chat id"
+msgstr "Chat ID Telegram"
+
+msgid "username"
+msgstr "Tên đăng nhập"
+
 msgid "back to personal info"
 msgstr "Quay lại thông tin cá nhân"
 
@@ -60,27 +81,6 @@ msgstr "Cập nhật"
 msgid "personal info"
 msgstr "Thông tin cá nhân"
 
-msgid "username"
-msgstr "Tên đăng nhập"
-
-msgid "last change"
-msgstr "Lần thay đổi cuối"
-
-msgid "full name"
-msgstr "Họ và tên"
-
-msgid "language"
-msgstr "Ngôn ngữ"
-
-msgid "telegram"
-msgstr "Telegram"
-
-msgid "telegram bot token"
-msgstr "Mã token bot Telegram"
-
-msgid "telegram chat id"
-msgstr "ID đoạn chat Telegram"
-
 msgid "register"
 msgstr "Đăng ký"
 
@@ -91,48 +91,48 @@ msgid "create account"
 msgstr "Tạo tài khoản"
 
 msgid "already have an account"
-msgstr "Đã có tài khoản"
+msgstr "Đã có tài khoản?"
 
 msgid "login now"
 msgstr "Đăng nhập ngay"
 
-msgid "change password success"
+msgid "password changed"
 msgstr "Đổi mật khẩu thành công"
 
-msgid "update personal info success"
+msgid "personal info updated"
 msgstr "Cập nhật thông tin cá nhân thành công"
 
-msgid "create account success"
+msgid "account created"
 msgstr "Tạo tài khoản thành công"
 
-msgid "you must login"
-msgstr "Bạn phải đăng nhập"
+msgid "login required"
+msgstr "Vui lòng đăng nhập để tiếp tục"
 
-msgid "you already login"
+msgid "already logged in"
 msgstr "Bạn đã đăng nhập rồi"
 
-msgid "username does not exist"
+msgid "username not found"
 msgstr "Tên đăng nhập không tồn tại"
 
-msgid "password is incorrect"
-msgstr "Mật khẩu không chính xác"
+msgid "password incorrect"
+msgstr "Mật khẩu không đúng"
 
 msgid "login"
 msgstr "Đăng nhập"
 
-msgid "welcome back to system"
-msgstr "Chào mừng quay trở lại hệ thống"
+msgid "welcome back"
+msgstr "Chào mừng bạn quay trở lại"
 
-msgid "not have account"
-msgstr "Chưa có tài khoản"
+msgid "no account"
+msgstr "Chưa có tài khoản?"
 
 msgid "login success"
 msgstr "Đăng nhập thành công"
 
-msgid "you just signed in to spent—wasn’t you? let us know right away."
-msgstr "Bạn vừa đăng nhập vào Spent—không phải bạn? Hãy báo cho chúng tôi ngay lập tức."
+msgid "suspicious login alert"
+msgstr "Bạn vừa đăng nhập vào Spent. Nếu không phải bạn, hãy báo ngay cho chúng tôi."
 
-msgid "good bye"
+msgid "goodbye"
 msgstr "Tạm biệt"
 
 msgid "menu"
@@ -153,8 +153,8 @@ msgstr "Cảnh báo"
 msgid "error"
 msgstr "Lỗi"
 
-msgid "enter a valid international phone number (e.g. +84123456789)."
-msgstr "Nhập số điện thoại quốc tế hợp lệ (ví dụ: +84123456789)."
+msgid "invalid international phone"
+msgstr "Vui lòng nhập số điện thoại quốc tế hợp lệ (ví dụ: +84123456789)"
 
-msgid "usernames may only contain letters, numbers, and underscores"
+msgid "invalid username format"
 msgstr "Tên đăng nhập chỉ được chứa chữ cái, chữ số và dấu gạch dưới"

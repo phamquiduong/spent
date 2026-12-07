@@ -17,7 +17,7 @@ class LoginForm(forms.Form):
         self.user = User.objects.filter(username=username).first()
 
         if not self.user:
-            raise forms.ValidationError(_("username does not exist"))
+            raise forms.ValidationError(_("username not found"))
 
         return username
 
@@ -25,6 +25,6 @@ class LoginForm(forms.Form):
         password = self.cleaned_data["password"]
 
         if self.user and not self.user.check_password(password):
-            raise forms.ValidationError(_("password is incorrect"))
+            raise forms.ValidationError(_("password incorrect"))
 
         return password
