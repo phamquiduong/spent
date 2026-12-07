@@ -1,5 +1,10 @@
 from abc import ABC, abstractmethod
 
+from django.template.loader import render_to_string
+from pydantic import BaseModel
+
+from notification.tasks import send_mail
+
 
 class BaseProvider(ABC):
     @staticmethod
@@ -19,3 +24,16 @@ class Notification:
             message = provider.build_message(message)
             if message:
                 provider.send(message)
+
+
+class BaseMailService(ABC):
+    _subject: str
+    _template: str
+
+    def send(self, to: str | list[str], context: BaseModel | None = None):
+        to = to if isinstance(to, list) else [to]
+        context_dict = context.model_dump() if context else {}
+
+        html_content = render_to_string(self._template, context_dict)
+
+        send_mail.delay(subject=self._subject, html_content=html_content, to=to)

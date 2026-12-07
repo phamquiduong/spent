@@ -10,7 +10,7 @@ from authentication.decorators.auth import require_auth
 
 @require_auth
 def change_password_view(request: HttpRequest) -> HttpResponse:
-    form = ChangePasswordForm(request.POST or None, user=request.user)  # type:ignore
+    form = ChangePasswordForm(request.POST or None, user=request.user)
 
     if form.is_valid():
         user = form.save()

@@ -122,6 +122,15 @@ STATIC_ROOT = BASE_DIR.parent / "static"
 
 MAILERS = {
     "default": {
-        "BACKEND": "django.core.mail.backends.console.EmailBackend",
+        "BACKEND": "django.core.mail.backends.smtp.EmailBackend",
+        "OPTIONS": {
+            "host": os.getenv("MAIL_HOST"),
+            "port": os.getenv("MAIL_PORT"),
+            "use_tls": True,
+            "username": os.getenv("MAIL_USER"),
+            "password": os.getenv("MAIL_PASS"),
+            "timeout": 10,
+        },
     },
 }
+FROM_EMAIL = os.getenv("FROM_EMAIL")
