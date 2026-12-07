@@ -18,6 +18,8 @@ class UserManager(AbstractUserManager):
 
 class User(AbstractUser):
     email = models.EmailField(_("email address"), unique=True, blank=True, null=True)
+    email_verified = models.BooleanField(default=False)
+
     phone_number = models.CharField(
         _("phone number"), max_length=16, unique=True, null=True, blank=True, validators=[phone_number_validator]
     )
@@ -57,6 +59,15 @@ class User(AbstractUser):
             providers.append(TelegramProvider(bot_token=self.telegram_bot_token, chat_id=self.telegram_chat_id))
 
         self.notification = Notification(*providers)
+
+    def save(self, *args, **kwargs):
+        if self.pk:
+            old_email = type(self).objects.filter(pk=self.pk).values_list("email", flat=True).first()
+
+            if old_email != self.email:
+                self.email_verified = False
+
+        super().save(*args, **kwargs)
 
     class Meta:
         db_table = "users"
