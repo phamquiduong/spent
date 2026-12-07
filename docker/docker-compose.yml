@@ -29,6 +29,11 @@ services:
       dockerfile: docker/celery/Dockerfile
     environment:
       REDIS_URL: redis://:${REDIS_PASS}@redis:6379
+      MAIL_HOST: ${MAIL_HOST}
+      MAIL_PORT: ${MAIL_PORT}
+      MAIL_USER: ${MAIL_USER}
+      MAIL_PASS: ${MAIL_PASS}
+      FROM_EMAIL: ${FROM_EMAIL}
     volumes:
       - ../src:/src
     restart: always

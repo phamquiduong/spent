@@ -6,16 +6,25 @@ from django.utils.translation import gettext_lazy as _
 
 from authentication.decorators.auth import require_not_auth
 from authentication.forms.login import LoginForm
+from notification.services.mail.login import LoginMailContext, LoginMailService
 
 
 @require_not_auth
 def login_view(request: HttpRequest) -> HttpResponse:
     form = LoginForm(request.POST or None)
 
-    if form.is_valid():
-        login(request, form.user)
+    if form.is_valid() and form.user:
+        user = form.user
+        login(request, user)
+
         messages.success(request, _("login success"))
-        form.user.notification.send(_("you just signed in to spent—wasn’t you? let us know right away."))  # type:ignore
+
+        if user.email:
+            LoginMailService().send(to=user.email, context=LoginMailContext(username=user.username))
+
+        msg = _("you just signed in to spent—wasn’t you? let us know right away.")
+        user.notification.send(str(msg))
+
         return redirect("home")
 
     return render(request, "auth/pages/login.html", {"form": form})

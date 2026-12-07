@@ -16,8 +16,6 @@ class TelegramProvider(BaseProvider):
 
     @staticmethod
     def build_message(template: str) -> str:
-        template = str(template)
-
         return re.sub(
             r"\[([^\]]+)\]\(([^)]+)\)",
             lambda match: TelegramProvider._build_link(*match.groups()),

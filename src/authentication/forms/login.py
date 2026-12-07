@@ -1,11 +1,9 @@
 from django import forms
-from django.contrib.auth import get_user_model
 from django.contrib.auth.password_validation import validate_password
 from django.utils.translation import gettext_lazy as _
 
+from account.models import User
 from common.validators import username_validator
-
-User = get_user_model()
 
 
 class LoginForm(forms.Form):

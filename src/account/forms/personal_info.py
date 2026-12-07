@@ -1,9 +1,8 @@
 from typing import ClassVar
 
 from django import forms
-from django.contrib.auth import get_user_model
 
-User = get_user_model()
+from account.models import User
 
 
 class PersonalInfoForm(forms.ModelForm):
