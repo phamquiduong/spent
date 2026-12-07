@@ -1,6 +1,7 @@
 from django.contrib import messages
 from django.http import HttpRequest, HttpResponse
 from django.shortcuts import redirect, render
+from django.utils import translation
 from django.utils.translation import gettext_lazy as _
 
 from account.forms.personal_info import PersonalInfoForm
@@ -13,7 +14,8 @@ def personal_info_view(request: HttpRequest) -> HttpResponse:
     form = PersonalInfoForm(request.POST or None, instance=request.user)
 
     if form.is_valid():
-        form.save()
+        user = form.save()
+        translation.activate(user.language)
         messages.success(request, _("personal info updated"))
         return redirect("account-personal-info")
 
