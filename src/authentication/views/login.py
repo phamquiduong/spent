@@ -22,7 +22,7 @@ def login_view(request: HttpRequest) -> HttpResponse:
         msg = _("you just signed in to spent—wasn’t you? let us know right away.")
         msg = str(msg)
 
-        if user.email:
+        if user.email and user.email_verified:
             LoginMailService().send(to=user.email, context=LoginMailContext(username=user.username, message=msg))
 
         user.notification.send(msg)

@@ -19,147 +19,26 @@
 
     <div class="accordion mb-9">
       <!-- Username -->
-      <details class="accordion-item">
-        <summary class="accordion-header">
-          <div class="me-5">
-            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-person-fill" viewBox="0 0 16 16">
-              <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
-            </svg>
-          </div>
-          <div>
-            <h5>{% trans 'username' %}</h5>
-            <span>{{ user.username }}</span>
-          </div>
-        </summary>
-        <div class="accordion-body">
-          <div class="form-field mb-5">
-            <label for="inputUsername" class="form-label">{% trans 'username' %}</label>
-            <input type="text" class="form-control" id="inputUsername" name="username" value="{{ form.username.value|default:'' }}" />
-            {% include "components/field-error.html" with name="username" %}
-          </div>
-        </div>
-      </details>
+      {% include 'account/components/personal-info/username.html' %}
+
+      <!-- Email -->
+      {% include 'account/components/personal-info/email.html' %}
 
       <!-- Change password -->
-      <details class="accordion-item" onclick="window.location.href=`{% url 'account-change-password' %}`;">
-        <summary class="accordion-header">
-          <div class="me-5">
-            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-key" viewBox="0 0 16 16">
-              <path d="M0 8a4 4 0 0 1 7.465-2H14a.5.5 0 0 1 .354.146l1.5 1.5a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0L13 9.207l-.646.647a.5.5 0 0 1-.708 0L11 9.207l-.646.647a.5.5 0 0 1-.708 0L9 9.207l-.646.647A.5.5 0 0 1 8 10h-.535A4 4 0 0 1 0 8m4-3a3 3 0 1 0 2.712 4.285A.5.5 0 0 1 7.163 9h.63l.853-.854a.5.5 0 0 1 .708 0l.646.647.646-.647a.5.5 0 0 1 .708 0l.646.647.646-.647a.5.5 0 0 1 .708 0l.646.647.793-.793-1-1h-6.63a.5.5 0 0 1-.451-.285A3 3 0 0 0 4 5" />
-              <path d="M4 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0" />
-            </svg>
-          </div>
-          <div>
-            <h5>{% trans 'change password' %}</h5>
-            <span>{% trans 'last change' %}: {{ user.last_password_change }}</span>
-          </div>
-        </summary>
-      </details>
+      {% include 'account/components/personal-info/change-password.html' %}
 
       <!-- Full name -->
-      <details class="accordion-item">
-        <summary class="accordion-header">
-          <div class="me-5">
-            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-person-badge" viewBox="0 0 16 16">
-              <path d="M6.5 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1zM11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
-              <path d="M4.5 0A2.5 2.5 0 0 0 2 2.5V14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2.5A2.5 2.5 0 0 0 11.5 0zM3 2.5A1.5 1.5 0 0 1 4.5 1h7A1.5 1.5 0 0 1 13 2.5v10.795a4.2 4.2 0 0 0-.776-.492C11.392 12.387 10.063 12 8 12s-3.392.387-4.224.803a4.2 4.2 0 0 0-.776.492z" />
-            </svg>
-          </div>
-          <div>
-            <h5>{% trans 'full name' %}</h5>
-            <span>{{ user.full_name|default:'-' }}</span>
-          </div>
-        </summary>
-        <div class="accordion-body">
-          <div class="form-field mb-5">
-            <label for="inputFirstName" class="form-label">{% trans 'first name' %}</label>
-            <input type="text" class="form-control" id="inputFirstName" name="first_name" value="{{ form.first_name.value|default:'' }}" />
-            {% include "components/field-error.html" with name="first_name" %}
-          </div>
-
-          <div class="form-field mb-5">
-            <label for="inputMiddleName" class="form-label">{% trans 'middle name' %}</label>
-            <input type="text" class="form-control" id="inputMiddleName" name="middle_name" value="{{ form.middle_name.value|default:'' }}" />
-            {% include "components/field-error.html" with name="middle_name" %}
-          </div>
-
-          <div class="form-field">
-            <label for="inputLastName" class="form-label">{% trans 'last name' %}</label>
-            <input type="text" class="form-control" id="inputLastName" name="last_name" value="{{ form.last_name.value|default:'' }}" />
-            {% include "components/field-error.html" with name="last_name" %}
-          </div>
-        </div>
-      </details>
+      {% include 'account/components/personal-info/full-name.html' %}
 
       <!-- Language -->
-      <details class="accordion-item">
-        <summary class="accordion-header">
-          <div class="me-5">
-            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-translate" viewBox="0 0 16 16">
-              <path d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z" />
-              <path d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31" />
-            </svg>
-          </div>
-          <div>
-            <h5>{% trans 'language' %}</h5>
-            <span>{{ form.instance.get_language_display }}</span>
-          </div>
-        </summary>
-
-        <div class="accordion-body">
-          <div class="form-field">
-            <label for="selectLanguage" class="form-label">{% trans 'language' %}</label>
-            <select class="form-control" id="selectLanguage" name="language">
-              {% for code, name in languages.choices %}
-              <option value="{{ code }}" "{% if form.language.value == code %}" selected{%endif%}>{{ name }}</option>
-              {% endfor %}
-            </select>
-          </div>
-        </div>
-      </details>
+      {% include 'account/components/personal-info/language.html' %}
 
       <!-- Telegram -->
-      <details class="accordion-item">
-        <summary class="accordion-header">
-          <div class="me-5">
-            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-telegram" viewBox="0 0 16 16">
-              <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.287 5.906q-1.168.486-4.666 2.01-.567.225-.595.442c-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294q.39.01.868-.32 3.269-2.206 3.374-2.23c.05-.012.12-.026.166.016s.042.12.037.141c-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8 8 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629q.14.092.27.187c.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.4 1.4 0 0 0-.013-.315.34.34 0 0 0-.114-.217.53.53 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09" />
-            </svg>
-          </div>
-          <div>
-            <h5>{% trans 'telegram' %}</h5>
-            <span>
-              {% if form.telegram_bot_token.value and form.telegram_chat_id.value %}
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-check-circle" viewBox="0 0 16 16">
-                <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
-                <path d="m10.97 4.97-.02.022-3.473 4.425-2.093-2.094a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-1.071-1.05" />
-              </svg>
-              {% else %}
-              -
-              {% endif %}
-            </span>
-          </div>
-        </summary>
+      {% include 'account/components/personal-info/telegram.html' %}
 
-        <div class="accordion-body">
-          <div class="form-field mb-5">
-            <label for="inputTelegramBotToken" class="form-label">{% trans 'telegram bot token' %}</label>
-            <input type="text" class="form-control" id="inputTelegramBotToken" name="telegram_bot_token" value="{{ form.telegram_bot_token.value|default:'' }}" />
-            {% include "components/field-error.html" with name="telegram_bot_token" %}
-          </div>
-
-          <div class="form-field mb-5">
-            <label for="inputTelegramChatId" class="form-label">{% trans 'telegram chat id' %}</label>
-            <input type="text" class="form-control" id="inputTelegramChatId" name="telegram_chat_id" value="{{ form.telegram_chat_id.value|default:'' }}" />
-            {% include "components/field-error.html" with name="telegram_chat_id" %}
-          </div>
-        </div>
-      </details>
-    </div>
-
-    <div class="d-grid gap-2">
-      <button type="submit" class="theme-primary btn-solid">{% trans 'update' %}</button>
-    </div>
+      <div class="d-grid gap-2">
+        <button type="submit" class="theme-primary btn-solid">{% trans 'update' %}</button>
+      </div>
   </form>
 </div>
 {% endblock main %}
