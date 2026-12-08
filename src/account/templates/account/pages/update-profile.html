@@ -3,41 +3,41 @@
 {% load i18n %}
 
 {% block title %}
-{% trans 'personal info' %}
+{% trans 'update profile' %}
 {% endblock title %}
 
 {% block nav %}
-{% include "components/nav.html" with path="account-personal-info" %}
+{% include "components/nav.html" with path="account-update-profile" %}
 {% endblock nav %}
 
 {% block main %}
 <div class="container bg-1 mt-9 p-5 rounded border shadow" style="max-width: 42rem">
-  <h4 class="text-center mb-9 mt-5">{% trans 'personal info' %}</h4>
+  <h4 class="text-center mb-9 mt-5">{% trans 'update profile' %}</h4>
 
   <form method="post">
     {% csrf_token %}
 
     <div class="accordion mb-9">
       <!-- Username -->
-      {% include 'account/components/personal-info/username.html' %}
+      {% include 'account/components/update-profile/username.html' %}
 
       <!-- Email -->
-      {% include 'account/components/personal-info/email.html' %}
+      {% include 'account/components/update-profile/email.html' %}
 
       <!-- Phone -->
-      {% include 'account/components/personal-info/phone.html' %}
+      {% include 'account/components/update-profile/phone.html' %}
 
       <!-- Change password -->
-      {% include 'account/components/personal-info/change-password.html' %}
+      {% include 'account/components/update-profile/change-password.html' %}
 
       <!-- Full name -->
-      {% include 'account/components/personal-info/full-name.html' %}
+      {% include 'account/components/update-profile/full-name.html' %}
 
       <!-- Language -->
-      {% include 'account/components/personal-info/language.html' %}
+      {% include 'account/components/update-profile/language.html' %}
 
       <!-- Telegram -->
-      {% include 'account/components/personal-info/telegram.html' %}
+      {% include 'account/components/update-profile/telegram.html' %}
 
       <div class="d-grid gap-2">
         <button type="submit" class="theme-primary btn-solid">{% trans 'update' %}</button>

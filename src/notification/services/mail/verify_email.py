@@ -13,7 +13,7 @@ class VerifyEmailMailContext(BaseModel):
 
 
 class VerifyEmailMailService(BaseMailService):
-    _subject: str = f"[no-reply] {_('verify email')}"
+    _subject: str = str(_("verify your email address"))
     _template: str = "mail/verify-email.html"
 
     def send(self, to: str | list[str], context: VerifyEmailMailContext):

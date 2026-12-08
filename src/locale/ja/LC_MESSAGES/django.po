@@ -1,9 +1,14 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 23:03+0700\n"
-"PO-Revision-Date: 2026-12-08 03:13+0700\n"
+"POT-Creation-Date: 2026-12-09 01:22+0700\n"
+"PO-Revision-Date: 2026-12-09 01:22+0700\n"
 "Last-Translator: \n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -12,25 +17,59 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "profile"
+msgstr "プロフィール"
+
+msgid "preferences"
+msgstr "設定"
+
+msgid "telegram"
+msgstr "Telegram"
+
+msgid "account status"
+msgstr "アカウント状態"
+
+msgid "important dates"
+msgstr "重要な日付"
+
 msgid "current password incorrect"
 msgstr "現在のパスワードが正しくありません"
 
 msgid "password same as current"
-msgstr "新しいパスワードは現在のパスワードと異なるものを設定してください"
+msgstr "新しいパスワードは現在のパスワードと異なるものにしてください"
 
 msgid "password mismatch"
 msgstr "確認用パスワードが一致しません"
 
 msgid "username taken"
-msgstr "このユーザー名は既に使用されています。別のユーザー名を入力してください"
+msgstr "このユーザー名は既に使用されています。別のユーザー名を選択してください"
 
-#, fuzzy
-#| msgid "password incorrect"
 msgid "otp code incorrect"
-msgstr "パスワードが正しくありません"
+msgstr "認証コード（OTP）が正しくありません"
+
+msgid "user"
+msgstr "ユーザー"
+
+msgid "otp code"
+msgstr "認証コード（OTP）"
+
+msgid "expiration time"
+msgstr "有効期限"
+
+msgid "otp"
+msgstr "OTP"
+
+msgid "otps"
+msgstr "OTP一覧"
+
+msgid "last password change"
+msgstr "最終パスワード変更日時"
 
 msgid "email address"
 msgstr "メールアドレス"
+
+msgid "email verified"
+msgstr "メールアドレスの認証が完了しました"
 
 msgid "phone number"
 msgstr "電話番号"
@@ -44,38 +83,38 @@ msgstr "姓"
 msgid "middle name"
 msgstr "ミドルネーム"
 
+msgid "language"
+msgstr "言語"
+
+msgid "telegram bot token"
+msgstr "Telegramボットトークン"
+
+msgid "telegram chat id"
+msgstr "TelegramチャットID"
+
 msgid "suspicious login alert"
-msgstr "Spentへのログインが検出されました。お心当たりがない場合は、直ちにご連絡ください。"
+msgstr "Spentへの新しいログインがありました。心当たりがない場合は、直ちにご連絡ください。"
+
+msgid "users"
+msgstr "ユーザー一覧"
 
 msgid "change password"
 msgstr "パスワード変更"
 
 msgid "last changed"
-msgstr "最終更新日時"
+msgstr "最終更新"
 
 msgid "verify"
-msgstr ""
+msgstr "認証する"
 
 msgid "full name"
 msgstr "氏名"
 
-msgid "language"
-msgstr "言語"
-
-msgid "telegram"
-msgstr "Telegram"
-
-msgid "telegram bot token"
-msgstr "Telegram Bot トークン"
-
-msgid "telegram chat id"
-msgstr "Telegram チャットID"
-
 msgid "username"
 msgstr "ユーザー名"
 
-msgid "back to personal info"
-msgstr "プロフィールに戻る"
+msgid "back to update profile page"
+msgstr "プロフィール更新ページに戻る"
 
 msgid "current password"
 msgstr "現在のパスワード"
@@ -89,9 +128,6 @@ msgstr "パスワード（確認）"
 msgid "update"
 msgstr "更新"
 
-msgid "personal info"
-msgstr "プロフィール"
-
 msgid "register"
 msgstr "新規登録"
 
@@ -99,40 +135,40 @@ msgid "register new account"
 msgstr "新規アカウント登録"
 
 msgid "create account"
-msgstr "アカウントを作成"
+msgstr "アカウント作成"
 
 msgid "already have an account"
-msgstr "既にアカウントをお持ちの方"
+msgstr "すでにアカウントをお持ちですか？"
 
 msgid "login now"
 msgstr "今すぐログイン"
 
+msgid "update profile"
+msgstr "プロフィール更新"
+
 msgid "verify email"
-msgstr ""
+msgstr "メールアドレス認証"
 
 msgid "password changed"
 msgstr "パスワードを変更しました"
 
-msgid "personal info updated"
-msgstr "プロフィールを更新しました"
-
 msgid "account created"
 msgstr "アカウントを作成しました"
 
+msgid "profile updated"
+msgstr "プロフィールを更新しました"
+
 msgid "otp code sent"
-msgstr ""
+msgstr "認証コード（OTP）を送信しました"
 
 msgid "verify email sent"
-msgstr ""
-
-msgid "email verified"
-msgstr ""
+msgstr "認証メールを送信しました"
 
 msgid "login required"
-msgstr "続行するにはログインが必要です"
+msgstr "続行するにはログインしてください"
 
 msgid "already logged in"
-msgstr "既にログインしています"
+msgstr "すでにログインしています"
 
 msgid "username not found"
 msgstr "ユーザー名が見つかりません"
@@ -147,13 +183,13 @@ msgid "welcome back"
 msgstr "おかえりなさい"
 
 msgid "no account"
-msgstr "アカウントをお持ちでない方"
+msgstr "アカウントをお持ちでないですか？"
 
 msgid "login success"
 msgstr "ログインしました"
 
 msgid "goodbye"
-msgstr "ログアウトしました。ご利用ありがとうございました"
+msgstr "ログアウトしました"
 
 msgid "menu"
 msgstr "メニュー"
@@ -174,16 +210,78 @@ msgid "error"
 msgstr "エラー"
 
 msgid "invalid international phone"
-msgstr "有効な国際電話番号を入力してください（例：+819012345678）"
+msgstr "有効な国際電話番号を入力してください（例: +819012345678）"
 
 msgid "invalid username format"
-msgstr "ユーザー名は半角英数字とアンダースコア（_）のみ使用できます"
+msgstr "ユーザー名には半角英数字とアンダースコア（_）のみ使用できます"
 
-msgid "your 6 digit verification code"
-msgstr ""
+msgid "pending"
+msgstr "待機中"
 
-msgid "your code will expired at"
-msgstr ""
+msgid "running"
+msgstr "実行中"
 
-msgid "if you did not request this ignore this email"
-msgstr ""
+msgid "failed"
+msgstr "失敗"
+
+msgid "url"
+msgstr "URL"
+
+msgid "request"
+msgstr "リクエスト"
+
+msgid "response code"
+msgstr "レスポンスコード"
+
+msgid "response body"
+msgstr "レスポンスボディ"
+
+msgid "status"
+msgstr "ステータス"
+
+msgid "api call history"
+msgstr "API呼び出し履歴"
+
+msgid "api call histories"
+msgstr "API呼び出し履歴一覧"
+
+msgid "subject"
+msgstr "件名"
+
+msgid "html content"
+msgstr "HTML本文"
+
+msgid "recipients"
+msgstr "宛先"
+
+msgid "email sending history"
+msgstr "メール送信履歴"
+
+msgid "email sending histories"
+msgstr "メール送信履歴一覧"
+
+msgid "new login detected"
+msgstr "新しいログインが検出されました"
+
+msgid "verify your email address"
+msgstr "メールアドレスの認証"
+
+#, python-format
+msgid "Hello %(username)s,"
+msgstr "%(username)s 様、"
+
+msgid "a new login was detected on your account"
+msgstr "お客様のアカウントへの新しいログインが検出されました"
+
+msgid "if this was not you please change your password immediately"
+msgstr "心当たりがない場合は、直ちにパスワードを変更してください"
+
+msgid "your verification code is"
+msgstr "認証コードは次のとおりです"
+
+#, python-format
+msgid "This code will expire at %(expired_at)s."
+msgstr "このコードの有効期限は %(expired_at)s です。"
+
+msgid "if you did not request this verification code please ignore this email"
+msgstr "この認証コードをリクエストしていない場合は、このメールを無視してください"

@@ -5,7 +5,7 @@ from django import forms
 from account.models import User
 
 
-class PersonalInfoForm(forms.ModelForm):
+class UpdateProfileForm(forms.ModelForm):
     class Meta:
         model = User
         fields: ClassVar[list[str]] = [

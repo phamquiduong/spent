@@ -1,9 +1,14 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 23:03+0700\n"
-"PO-Revision-Date: 2026-12-08 03:13+0700\n"
+"POT-Creation-Date: 2026-12-09 01:22+0700\n"
+"PO-Revision-Date: 2026-12-09 01:23+0700\n"
 "Last-Translator: \n"
 "Language-Team: English\n"
 "Language: en\n"
@@ -12,25 +17,59 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "profile"
+msgstr "Profile"
+
+msgid "preferences"
+msgstr "Preferences"
+
+msgid "telegram"
+msgstr "Telegram"
+
+msgid "account status"
+msgstr "Account status"
+
+msgid "important dates"
+msgstr "Important dates"
+
 msgid "current password incorrect"
 msgstr "Current password is incorrect"
 
 msgid "password same as current"
-msgstr "New password cannot be the same as the current password"
+msgstr "New password cannot be the same as your current password"
 
 msgid "password mismatch"
 msgstr "Passwords do not match"
 
 msgid "username taken"
-msgstr "This username is already taken. Please choose another one"
+msgstr "This username is already taken, please choose another"
 
-#, fuzzy
-#| msgid "password incorrect"
 msgid "otp code incorrect"
-msgstr "Password is incorrect"
+msgstr "OTP code is incorrect"
+
+msgid "user"
+msgstr "User"
+
+msgid "otp code"
+msgstr "OTP code"
+
+msgid "expiration time"
+msgstr "Expiration time"
+
+msgid "otp"
+msgstr "OTP"
+
+msgid "otps"
+msgstr "OTPs"
+
+msgid "last password change"
+msgstr "Last password change"
 
 msgid "email address"
 msgstr "Email address"
+
+msgid "email verified"
+msgstr "Email verified successfully"
 
 msgid "phone number"
 msgstr "Phone number"
@@ -44,8 +83,20 @@ msgstr "Last name"
 msgid "middle name"
 msgstr "Middle name"
 
+msgid "language"
+msgstr "Language"
+
+msgid "telegram bot token"
+msgstr "Telegram bot token"
+
+msgid "telegram chat id"
+msgstr "Telegram chat ID"
+
 msgid "suspicious login alert"
-msgstr "You just signed in to Spent—wasn't you? Let us know right away."
+msgstr "You just logged into Spent. If this wasn't you, please report it to us immediately."
+
+msgid "users"
+msgstr "Users"
 
 msgid "change password"
 msgstr "Change password"
@@ -54,28 +105,16 @@ msgid "last changed"
 msgstr "Last changed"
 
 msgid "verify"
-msgstr ""
+msgstr "Verify"
 
 msgid "full name"
 msgstr "Full name"
 
-msgid "language"
-msgstr "Language"
-
-msgid "telegram"
-msgstr "Telegram"
-
-msgid "telegram bot token"
-msgstr "Telegram bot token"
-
-msgid "telegram chat id"
-msgstr "Telegram chat ID"
-
 msgid "username"
 msgstr "Username"
 
-msgid "back to personal info"
-msgstr "Back to personal info"
+msgid "back to update profile page"
+msgstr "Back to update profile page"
 
 msgid "current password"
 msgstr "Current password"
@@ -88,9 +127,6 @@ msgstr "Confirm password"
 
 msgid "update"
 msgstr "Update"
-
-msgid "personal info"
-msgstr "Personal info"
 
 msgid "register"
 msgstr "Register"
@@ -105,28 +141,28 @@ msgid "already have an account"
 msgstr "Already have an account?"
 
 msgid "login now"
-msgstr "Log in now"
+msgstr "Login now"
+
+msgid "update profile"
+msgstr "Update profile"
 
 msgid "verify email"
-msgstr ""
+msgstr "Verify email"
 
 msgid "password changed"
 msgstr "Password changed successfully"
 
-msgid "personal info updated"
-msgstr "Personal info updated successfully"
-
 msgid "account created"
 msgstr "Account created successfully"
 
+msgid "profile updated"
+msgstr "Profile updated successfully"
+
 msgid "otp code sent"
-msgstr ""
+msgstr "OTP code sent"
 
 msgid "verify email sent"
-msgstr ""
-
-msgid "email verified"
-msgstr ""
+msgstr "Verification email sent"
 
 msgid "login required"
 msgstr "Please log in to continue"
@@ -135,13 +171,13 @@ msgid "already logged in"
 msgstr "You are already logged in"
 
 msgid "username not found"
-msgstr "Username does not exist"
+msgstr "Username not found"
 
 msgid "password incorrect"
 msgstr "Password is incorrect"
 
 msgid "login"
-msgstr "Log in"
+msgstr "Login"
 
 msgid "welcome back"
 msgstr "Welcome back"
@@ -162,7 +198,7 @@ msgid "home"
 msgstr "Home"
 
 msgid "logout"
-msgstr "Log out"
+msgstr "Logout"
 
 msgid "success"
 msgstr "Success"
@@ -174,16 +210,78 @@ msgid "error"
 msgstr "Error"
 
 msgid "invalid international phone"
-msgstr "Enter a valid international phone number (e.g. +84123456789)"
+msgstr "Please enter a valid international phone number (e.g., +1234567890)"
 
 msgid "invalid username format"
-msgstr "Usernames may only contain letters, numbers, and underscores"
+msgstr "Username can only contain letters, numbers, and underscores"
 
-msgid "your 6 digit verification code"
-msgstr ""
+msgid "pending"
+msgstr "Pending"
 
-msgid "your code will expired at"
-msgstr ""
+msgid "running"
+msgstr "Running"
 
-msgid "if you did not request this ignore this email"
-msgstr ""
+msgid "failed"
+msgstr "Failed"
+
+msgid "url"
+msgstr "URL"
+
+msgid "request"
+msgstr "Request"
+
+msgid "response code"
+msgstr "Response code"
+
+msgid "response body"
+msgstr "Response body"
+
+msgid "status"
+msgstr "Status"
+
+msgid "api call history"
+msgstr "API call history"
+
+msgid "api call histories"
+msgstr "API call histories"
+
+msgid "subject"
+msgstr "Subject"
+
+msgid "html content"
+msgstr "HTML content"
+
+msgid "recipients"
+msgstr "Recipients"
+
+msgid "email sending history"
+msgstr "Email sending history"
+
+msgid "email sending histories"
+msgstr "Email sending histories"
+
+msgid "new login detected"
+msgstr "New login detected"
+
+msgid "verify your email address"
+msgstr "Verify your email address"
+
+#, python-format
+msgid "Hello %(username)s,"
+msgstr "Hello %(username)s,"
+
+msgid "a new login was detected on your account"
+msgstr "A new login was detected on your account."
+
+msgid "if this was not you please change your password immediately"
+msgstr "If this wasn't you, please change your password immediately."
+
+msgid "your verification code is"
+msgstr "Your verification code is"
+
+#, python-format
+msgid "This code will expire at %(expired_at)s."
+msgstr "This code will expire at %(expired_at)s."
+
+msgid "if you did not request this verification code please ignore this email"
+msgstr "If you did not request this verification code, please ignore this email."

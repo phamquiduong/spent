@@ -1,3 +1,5 @@
+from http import HTTPMethod, HTTPStatus
+
 from django.contrib import messages
 from django.contrib.auth import login
 from django.http import HttpRequest, HttpResponse
@@ -10,13 +12,21 @@ from authentication.decorators.auth import require_not_auth
 
 @require_not_auth
 def register_view(request: HttpRequest) -> HttpResponse:
+    status = HTTPStatus.CREATED
     form = RegisterForm(request.POST or None)
 
-    if form.is_valid():
-        user = form.save()
-        if user:
-            messages.success(request, _("account created"))
-            login(request, user)
-            return redirect("home")
+    if request.method == HTTPMethod.POST:
+        if form.is_valid():
+            user = form.save()
+            if user:
+                login(request, user)
 
-    return render(request, "account/pages/register.html", {"form": form})
+                messages.success(request, _("account created"))
+                return redirect("home")
+            else:
+                # Handle username unique constraint
+                status = HTTPStatus.BAD_REQUEST
+        else:
+            status = HTTPStatus.BAD_REQUEST
+
+    return render(request, "account/pages/register.html", {"form": form}, status=status)

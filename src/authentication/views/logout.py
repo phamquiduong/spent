@@ -10,5 +10,6 @@ from authentication.decorators.auth import require_auth
 @require_auth
 def logout_view(request: HttpRequest) -> HttpResponse:
     logout(request)
+
     messages.success(request, _("goodbye"))
     return redirect("home")
