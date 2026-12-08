@@ -1,13 +1,13 @@
 {% load i18n %}
 
-<details class="accordion-item">
+<details class="accordion-item" {% if form.errors|get_item:'username' %}open{% endif %}>
   <summary class="accordion-header">
     <div class="me-5 fs-2xl">
       <i class="bi bi-person"></i>
     </div>
     <div>
       <h5>{% trans 'username' %}</h5>
-      <span>{{ form.instance.username }}</span>
+      <span>{{ user.username }}</span>
     </div>
   </summary>
   <div class="accordion-body">

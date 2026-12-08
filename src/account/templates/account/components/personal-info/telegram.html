@@ -8,7 +8,7 @@
     <div>
       <h5>{% trans 'telegram' %}</h5>
       <span>
-        {% if form.instance.telegram_bot_token and form.instance.telegram_chat_id %}
+        {% if user.telegram_bot_token and user.telegram_chat_id %}
         <i class="bi bi-check2-circle"></i>
         {% else %}
         -

@@ -11,6 +11,7 @@ class PersonalInfoForm(forms.ModelForm):
         fields: ClassVar[list[str]] = [
             "username",
             "email",
+            "phone_number",
             "first_name",
             "last_name",
             "middle_name",

@@ -1,6 +1,6 @@
 {% load i18n %}
 
-<details class="accordion-item">
+<details class="accordion-item" {% if form.errors|get_item:'email' %}open{% endif %}>
   <summary class="accordion-header">
     <div class="me-5 fs-2xl">
       <i class="bi bi-envelope"></i>
@@ -8,15 +8,15 @@
     <div>
       <h5>{% trans 'email address' %}</h5>
       <span>
-        {% if form.email and form.instance.email_verified %}
+        {% if form.email and user.email_verified %}
         <i class="bi bi-patch-check"></i>
         {% endif %}
 
-        {% if form.email and not form.instance.email_verified %}
+        {% if form.email and not user.email_verified %}
         <i class="bi bi-patch-exclamation"></i>
         {% endif %}
 
-        {{ form.instance.email|default:'-' }}
+        {{ user.email|default:'-' }}
       </span>
     </div>
   </summary>
