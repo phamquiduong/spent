@@ -6,10 +6,12 @@ class UserLanguageMiddleware:
         self.get_response = get_response
 
     def __call__(self, request):
-        user = request.user
+        language = request.user.language if request.user.is_authenticated else "vi"
 
-        if user.is_authenticated:
-            translation.activate(user.language)
-            request.LANGUAGE_CODE = user.language
+        translation.activate(language)
+        request.LANGUAGE_CODE = language
 
-        return self.get_response(request)
+        try:
+            return self.get_response(request)
+        finally:
+            translation.deactivate()
