@@ -12,7 +12,7 @@ from authentication.decorators.auth import require_not_auth
 
 @require_not_auth
 def register_view(request: HttpRequest) -> HttpResponse:
-    status = HTTPStatus.CREATED
+    status = HTTPStatus.OK
     form = RegisterForm(request.POST or None)
 
     if request.method == HTTPMethod.POST:
