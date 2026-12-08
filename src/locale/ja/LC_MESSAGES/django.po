@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 03:12+0700\n"
+"POT-Creation-Date: 2026-12-08 23:03+0700\n"
 "PO-Revision-Date: 2026-12-08 03:13+0700\n"
 "Last-Translator: \n"
 "Language-Team: Japanese\n"
@@ -24,6 +24,11 @@ msgstr "確認用パスワードが一致しません"
 msgid "username taken"
 msgstr "このユーザー名は既に使用されています。別のユーザー名を入力してください"
 
+#, fuzzy
+#| msgid "password incorrect"
+msgid "otp code incorrect"
+msgstr "パスワードが正しくありません"
+
 msgid "email address"
 msgstr "メールアドレス"
 
@@ -39,11 +44,17 @@ msgstr "姓"
 msgid "middle name"
 msgstr "ミドルネーム"
 
+msgid "suspicious login alert"
+msgstr "Spentへのログインが検出されました。お心当たりがない場合は、直ちにご連絡ください。"
+
 msgid "change password"
 msgstr "パスワード変更"
 
 msgid "last changed"
 msgstr "最終更新日時"
+
+msgid "verify"
+msgstr ""
 
 msgid "full name"
 msgstr "氏名"
@@ -96,6 +107,9 @@ msgstr "既にアカウントをお持ちの方"
 msgid "login now"
 msgstr "今すぐログイン"
 
+msgid "verify email"
+msgstr ""
+
 msgid "password changed"
 msgstr "パスワードを変更しました"
 
@@ -104,6 +118,15 @@ msgstr "プロフィールを更新しました"
 
 msgid "account created"
 msgstr "アカウントを作成しました"
+
+msgid "otp code sent"
+msgstr ""
+
+msgid "verify email sent"
+msgstr ""
+
+msgid "email verified"
+msgstr ""
 
 msgid "login required"
 msgstr "続行するにはログインが必要です"
@@ -128,9 +151,6 @@ msgstr "アカウントをお持ちでない方"
 
 msgid "login success"
 msgstr "ログインしました"
-
-msgid "suspicious login alert"
-msgstr "Spentへのログインが検出されました。お心当たりがない場合は、直ちにご連絡ください。"
 
 msgid "goodbye"
 msgstr "ログアウトしました。ご利用ありがとうございました"
@@ -158,3 +178,12 @@ msgstr "有効な国際電話番号を入力してください（例：+81901234
 
 msgid "invalid username format"
 msgstr "ユーザー名は半角英数字とアンダースコア（_）のみ使用できます"
+
+msgid "your 6 digit verification code"
+msgstr ""
+
+msgid "your code will expired at"
+msgstr ""
+
+msgid "if you did not request this ignore this email"
+msgstr ""

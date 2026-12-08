@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 03:12+0700\n"
+"POT-Creation-Date: 2026-12-08 23:03+0700\n"
 "PO-Revision-Date: 2026-12-08 03:13+0700\n"
 "Last-Translator: \n"
 "Language-Team: English\n"
@@ -24,6 +24,11 @@ msgstr "Passwords do not match"
 msgid "username taken"
 msgstr "This username is already taken. Please choose another one"
 
+#, fuzzy
+#| msgid "password incorrect"
+msgid "otp code incorrect"
+msgstr "Password is incorrect"
+
 msgid "email address"
 msgstr "Email address"
 
@@ -39,11 +44,17 @@ msgstr "Last name"
 msgid "middle name"
 msgstr "Middle name"
 
+msgid "suspicious login alert"
+msgstr "You just signed in to Spent—wasn't you? Let us know right away."
+
 msgid "change password"
 msgstr "Change password"
 
 msgid "last changed"
 msgstr "Last changed"
+
+msgid "verify"
+msgstr ""
 
 msgid "full name"
 msgstr "Full name"
@@ -96,6 +107,9 @@ msgstr "Already have an account?"
 msgid "login now"
 msgstr "Log in now"
 
+msgid "verify email"
+msgstr ""
+
 msgid "password changed"
 msgstr "Password changed successfully"
 
@@ -104,6 +118,15 @@ msgstr "Personal info updated successfully"
 
 msgid "account created"
 msgstr "Account created successfully"
+
+msgid "otp code sent"
+msgstr ""
+
+msgid "verify email sent"
+msgstr ""
+
+msgid "email verified"
+msgstr ""
 
 msgid "login required"
 msgstr "Please log in to continue"
@@ -128,9 +151,6 @@ msgstr "Don't have an account?"
 
 msgid "login success"
 msgstr "Logged in successfully"
-
-msgid "suspicious login alert"
-msgstr "You just signed in to Spent—wasn't you? Let us know right away."
 
 msgid "goodbye"
 msgstr "Goodbye"
@@ -158,3 +178,12 @@ msgstr "Enter a valid international phone number (e.g. +84123456789)"
 
 msgid "invalid username format"
 msgstr "Usernames may only contain letters, numbers, and underscores"
+
+msgid "your 6 digit verification code"
+msgstr ""
+
+msgid "your code will expired at"
+msgstr ""
+
+msgid "if you did not request this ignore this email"
+msgstr ""

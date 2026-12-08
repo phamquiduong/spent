@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% load i18n %}
+
+{% block title %}
+{% trans 'verify email' %}
+{% endblock title %}
+
+{% block nav %}
+{% include "components/nav.html" with path="account-verify-email" %}
+{% endblock nav %}
+
+{% block main %}
+<div class="container mt-9 p-9 bg-1 rounded border shadow" style="width: fit-content;">
+  <h4 class="text-center mb-9 mt-5">{% trans 'verify email' %}</h4>
+
+  <form method="post">
+    {% csrf_token %}
+
+    <div class="otp mb-9" data-bs-otp>
+      <input type="text" name="otp" class="otp-input" maxlength="6" inputmode="numeric" autocomplete="one-time-code" aria-label="Verification code" required value="{{ form.otp.value|default:'' }}">
+    </div>
+    {% include "components/field-error.html" with name="otp" %}
+
+    <div class="d-grid gap-2 mb-5">
+      <button type="submit" class="theme-primary btn-solid">{% trans 'verify' %}</button>
+    </div>
+  </form>
+</div>
+{% endblock main %}

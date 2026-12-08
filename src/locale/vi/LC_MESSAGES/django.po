@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 03:12+0700\n"
+"POT-Creation-Date: 2026-12-08 23:03+0700\n"
 "PO-Revision-Date: 2026-12-08 03:12+0700\n"
 "Last-Translator: \n"
 "Language-Team: Vietnamese\n"
@@ -24,6 +24,9 @@ msgstr "Mật khẩu xác nhận không khớp"
 msgid "username taken"
 msgstr "Tên đăng nhập này đã được sử dụng, vui lòng chọn tên khác"
 
+msgid "otp code incorrect"
+msgstr "Mã OTP không đúng"
+
 msgid "email address"
 msgstr "Địa chỉ email"
 
@@ -39,11 +42,17 @@ msgstr "Họ"
 msgid "middle name"
 msgstr "Tên đệm"
 
+msgid "suspicious login alert"
+msgstr "Bạn vừa đăng nhập vào Spent. Nếu không phải bạn, hãy báo ngay cho chúng tôi."
+
 msgid "change password"
 msgstr "Đổi mật khẩu"
 
 msgid "last changed"
 msgstr "Cập nhật lần cuối"
+
+msgid "verify"
+msgstr "Xác minh"
 
 msgid "full name"
 msgstr "Họ và tên"
@@ -96,6 +105,9 @@ msgstr "Đã có tài khoản?"
 msgid "login now"
 msgstr "Đăng nhập ngay"
 
+msgid "verify email"
+msgstr "Xác minh email"
+
 msgid "password changed"
 msgstr "Đổi mật khẩu thành công"
 
@@ -104,6 +116,15 @@ msgstr "Cập nhật thông tin cá nhân thành công"
 
 msgid "account created"
 msgstr "Tạo tài khoản thành công"
+
+msgid "otp code sent"
+msgstr "Đã gửi mã OTP"
+
+msgid "verify email sent"
+msgstr "Đã gửi email xác minh"
+
+msgid "email verified"
+msgstr "Xác minh email thành công"
 
 msgid "login required"
 msgstr "Vui lòng đăng nhập để tiếp tục"
@@ -128,9 +149,6 @@ msgstr "Chưa có tài khoản?"
 
 msgid "login success"
 msgstr "Đăng nhập thành công"
-
-msgid "suspicious login alert"
-msgstr "Bạn vừa đăng nhập vào Spent. Nếu không phải bạn, hãy báo ngay cho chúng tôi."
 
 msgid "goodbye"
 msgstr "Tạm biệt"
@@ -158,3 +176,12 @@ msgstr "Vui lòng nhập số điện thoại quốc tế hợp lệ (ví dụ: 
 
 msgid "invalid username format"
 msgstr "Tên đăng nhập chỉ được chứa chữ cái, chữ số và dấu gạch dưới"
+
+msgid "your 6 digit verification code"
+msgstr "Mã xác minh gồm 6 chữ số của bạn"
+
+msgid "your code will expired at"
+msgstr "Mã của bạn sẽ hết hạn vào lúc"
+
+msgid "if you did not request this ignore this email"
+msgstr "Nếu bạn không yêu cầu thao tác này, vui lòng bỏ qua email này"
