@@ -1,8 +1,6 @@
-from copy import copy
-
 from django.contrib import messages
 from django.http import HttpRequest, HttpResponse
-from django.shortcuts import redirect, render
+from django.shortcuts import get_object_or_404, redirect, render
 from django.utils import translation
 from django.utils.translation import gettext_lazy as _
 
@@ -13,7 +11,8 @@ from authentication.decorators.auth import require_auth
 
 @require_auth
 def personal_info_view(request: HttpRequest) -> HttpResponse:
-    form = PersonalInfoForm(request.POST or None, instance=copy(request.user))
+    user = get_object_or_404(User, id=request.user.id)
+    form = PersonalInfoForm(request.POST or None, instance=user)
 
     if form.is_valid():
         user = form.save()

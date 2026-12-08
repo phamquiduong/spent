@@ -5,8 +5,11 @@ from django.contrib.auth.models import UserManager as AbstractUserManager
 from django.db import models
 from django.utils.translation import gettext_lazy as _
 
+from account.models.otp import OTP
 from common.validators import phone_number_validator
 from notification.services.base import Notification
+from notification.services.mail.login import LoginMailContext, LoginMailService
+from notification.services.mail.verify_email import VerifyEmailMailContext, VerifyEmailMailService
 from notification.services.telegram import TelegramProvider
 
 
@@ -66,8 +69,28 @@ class User(AbstractUser):
 
             if old_email != self.email:
                 self.email_verified = False
+                OTP.objects.filter(user=self).delete()
 
         super().save(*args, **kwargs)
+
+    def send_login_email(self):
+        if self.email and self.email_verified:
+            LoginMailService().send(to=self.email, context=LoginMailContext(username=self.username))
+
+    def send_login_notification(self):
+        msg = _("suspicious login alert")
+        self.notification.send(str(msg))
+
+    def send_verify_email(self, otp: OTP):
+        if self.email and not self.email_verified:
+            VerifyEmailMailService().send(
+                to=self.email,
+                context=VerifyEmailMailContext(
+                    username=self.username,
+                    otp_code=otp.code,
+                    expired_at=otp.expired_at,
+                ),
+            )
 
     class Meta:
         db_table = "users"
