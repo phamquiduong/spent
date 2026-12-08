@@ -11,7 +11,7 @@
 {% endblock nav %}
 
 {% block main %}
-<div class="container bg-1 mt-9 p-5 rounded border shadow" style="max-width: 38rem">
+<div class="container bg-1 mt-9 p-5 rounded border shadow" style="max-width: 42rem">
   <h4 class="text-center mb-9 mt-5">{% trans 'personal info' %}</h4>
 
   <form method="post">
@@ -23,6 +23,9 @@
 
       <!-- Email -->
       {% include 'account/components/personal-info/email.html' %}
+
+      <!-- Phone -->
+      {% include 'account/components/personal-info/phone.html' %}
 
       <!-- Change password -->
       {% include 'account/components/personal-info/change-password.html' %}

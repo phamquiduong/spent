@@ -1,3 +1,5 @@
+from copy import copy
+
 from django.contrib import messages
 from django.http import HttpRequest, HttpResponse
 from django.shortcuts import redirect, render
@@ -11,7 +13,7 @@ from authentication.decorators.auth import require_auth
 
 @require_auth
 def personal_info_view(request: HttpRequest) -> HttpResponse:
-    form = PersonalInfoForm(request.POST or None, instance=request.user)
+    form = PersonalInfoForm(request.POST or None, instance=copy(request.user))
 
     if form.is_valid():
         user = form.save()

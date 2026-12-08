@@ -20,7 +20,7 @@ services:
     volumes:
       - ../src:/src
       - ../static:/static
-    command: [ "uv", "run", "python", "manage.py", "runserver", "0.0.0.0:8000" ]
+    command: [ 'sh', '-c', 'uv run python manage.py wait_for_db && uv run python manage.py runserver 0.0.0.0:8000' ]
     profiles:
       - backend
     restart: always
