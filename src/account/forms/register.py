@@ -16,9 +16,10 @@ class RegisterForm(forms.Form):
         return self.cleaned_data["username"].lower()
 
     def clean_password2(self):
-        password = self.cleaned_data.get("password")
-        password2 = self.cleaned_data.get("password2")
+        password = self.cleaned_data["password"]
+        password2 = self.cleaned_data["password2"]
 
+        # Check confirm password mismatch
         if password and password != password2:
             raise forms.ValidationError(_("password mismatch"))
 
@@ -31,4 +32,5 @@ class RegisterForm(forms.Form):
                 password=self.cleaned_data["password"],
             )
         except IntegrityError:
+            # Username unique constraint
             self.add_error("username", _("username taken"))

@@ -1,9 +1,14 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 23:03+0700\n"
-"PO-Revision-Date: 2026-12-08 03:12+0700\n"
+"POT-Creation-Date: 2026-12-09 01:22+0700\n"
+"PO-Revision-Date: 2026-12-09 01:22+0700\n"
 "Last-Translator: \n"
 "Language-Team: Vietnamese\n"
 "Language: vi\n"
@@ -11,6 +16,21 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "profile"
+msgstr "Hồ sơ"
+
+msgid "preferences"
+msgstr "Tùy chọn"
+
+msgid "telegram"
+msgstr "Telegram"
+
+msgid "account status"
+msgstr "Trạng thái tài khoản"
+
+msgid "important dates"
+msgstr "Các mốc thời gian quan trọng"
 
 msgid "current password incorrect"
 msgstr "Mật khẩu hiện tại không đúng"
@@ -27,8 +47,29 @@ msgstr "Tên đăng nhập này đã được sử dụng, vui lòng chọn tên
 msgid "otp code incorrect"
 msgstr "Mã OTP không đúng"
 
+msgid "user"
+msgstr "Người dùng"
+
+msgid "otp code"
+msgstr "Mã OTP"
+
+msgid "expiration time"
+msgstr "Thời gian hết hạn"
+
+msgid "otp"
+msgstr "OTP"
+
+msgid "otps"
+msgstr "Các mã OTP"
+
+msgid "last password change"
+msgstr "Lần đổi mật khẩu cuối"
+
 msgid "email address"
 msgstr "Địa chỉ email"
+
+msgid "email verified"
+msgstr "Xác minh email thành công"
 
 msgid "phone number"
 msgstr "Số điện thoại"
@@ -42,8 +83,20 @@ msgstr "Họ"
 msgid "middle name"
 msgstr "Tên đệm"
 
+msgid "language"
+msgstr "Ngôn ngữ"
+
+msgid "telegram bot token"
+msgstr "Token bot Telegram"
+
+msgid "telegram chat id"
+msgstr "Chat ID Telegram"
+
 msgid "suspicious login alert"
 msgstr "Bạn vừa đăng nhập vào Spent. Nếu không phải bạn, hãy báo ngay cho chúng tôi."
+
+msgid "users"
+msgstr "Người dùng"
 
 msgid "change password"
 msgstr "Đổi mật khẩu"
@@ -57,23 +110,11 @@ msgstr "Xác minh"
 msgid "full name"
 msgstr "Họ và tên"
 
-msgid "language"
-msgstr "Ngôn ngữ"
-
-msgid "telegram"
-msgstr "Telegram"
-
-msgid "telegram bot token"
-msgstr "Token bot Telegram"
-
-msgid "telegram chat id"
-msgstr "Chat ID Telegram"
-
 msgid "username"
 msgstr "Tên đăng nhập"
 
-msgid "back to personal info"
-msgstr "Quay lại thông tin cá nhân"
+msgid "back to update profile page"
+msgstr "Quay lại trang cập nhật hồ sơ"
 
 msgid "current password"
 msgstr "Mật khẩu hiện tại"
@@ -86,9 +127,6 @@ msgstr "Xác nhận mật khẩu"
 
 msgid "update"
 msgstr "Cập nhật"
-
-msgid "personal info"
-msgstr "Thông tin cá nhân"
 
 msgid "register"
 msgstr "Đăng ký"
@@ -105,26 +143,26 @@ msgstr "Đã có tài khoản?"
 msgid "login now"
 msgstr "Đăng nhập ngay"
 
+msgid "update profile"
+msgstr "Cập nhật hồ sơ"
+
 msgid "verify email"
 msgstr "Xác minh email"
 
 msgid "password changed"
 msgstr "Đổi mật khẩu thành công"
 
-msgid "personal info updated"
-msgstr "Cập nhật thông tin cá nhân thành công"
-
 msgid "account created"
 msgstr "Tạo tài khoản thành công"
+
+msgid "profile updated"
+msgstr "Cập nhật hồ sơ thành công"
 
 msgid "otp code sent"
 msgstr "Đã gửi mã OTP"
 
 msgid "verify email sent"
 msgstr "Đã gửi email xác minh"
-
-msgid "email verified"
-msgstr "Xác minh email thành công"
 
 msgid "login required"
 msgstr "Vui lòng đăng nhập để tiếp tục"
@@ -177,11 +215,73 @@ msgstr "Vui lòng nhập số điện thoại quốc tế hợp lệ (ví dụ: 
 msgid "invalid username format"
 msgstr "Tên đăng nhập chỉ được chứa chữ cái, chữ số và dấu gạch dưới"
 
-msgid "your 6 digit verification code"
-msgstr "Mã xác minh gồm 6 chữ số của bạn"
+msgid "pending"
+msgstr "Đang chờ"
 
-msgid "your code will expired at"
-msgstr "Mã của bạn sẽ hết hạn vào lúc"
+msgid "running"
+msgstr "Đang chạy"
 
-msgid "if you did not request this ignore this email"
-msgstr "Nếu bạn không yêu cầu thao tác này, vui lòng bỏ qua email này"
+msgid "failed"
+msgstr "Thất bại"
+
+msgid "url"
+msgstr "URL"
+
+msgid "request"
+msgstr "Yêu cầu"
+
+msgid "response code"
+msgstr "Mã phản hồi"
+
+msgid "response body"
+msgstr "Nội dung phản hồi"
+
+msgid "status"
+msgstr "Trạng thái"
+
+msgid "api call history"
+msgstr "Lịch sử gọi API"
+
+msgid "api call histories"
+msgstr "Lịch sử các lần gọi API"
+
+msgid "subject"
+msgstr "Tiêu đề"
+
+msgid "html content"
+msgstr "Nội dung HTML"
+
+msgid "recipients"
+msgstr "Người nhận"
+
+msgid "email sending history"
+msgstr "Lịch sử gửi email"
+
+msgid "email sending histories"
+msgstr "Lịch sử các lần gửi email"
+
+msgid "new login detected"
+msgstr "Phát hiện đăng nhập mới"
+
+msgid "verify your email address"
+msgstr "Xác minh địa chỉ email của bạn"
+
+#, python-format
+msgid "Hello %(username)s,"
+msgstr "Xin chào %(username)s,"
+
+msgid "a new login was detected on your account"
+msgstr "Hệ thống vừa phát hiện một lần đăng nhập mới vào tài khoản của bạn"
+
+msgid "if this was not you please change your password immediately"
+msgstr "Nếu không phải bạn thực hiện, vui lòng đổi mật khẩu ngay lập tức"
+
+msgid "your verification code is"
+msgstr "Mã xác minh của bạn là"
+
+#, python-format
+msgid "This code will expire at %(expired_at)s."
+msgstr "Mã này sẽ hết hạn vào lúc %(expired_at)s."
+
+msgid "if you did not request this verification code please ignore this email"
+msgstr "Nếu bạn không yêu cầu mã xác minh này, vui lòng bỏ qua email này"

@@ -1,9 +1,35 @@
 {% load i18n %}
 
-<p>Dear <strong>{{ username }}</strong></p>
-<br>
-<p>{% trans 'suspicious login alert' %}</p>
-<br>
----
-<p><strong>Spent</strong></p>
-<p>Develop by PQD</p>
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr>
+    <td align="center">
+      <table width="100%" cellpadding="20" cellspacing="0" border="0" style="max-width:440px;background:#ffffff;border:1px solid #e5e7eb;">
+        <tr>
+          <td>
+            <p style="margin:0 0 12px;font-size:15px;">
+              {% blocktrans with username=username %}Hello {{ username }},{% endblocktrans %}
+            </p>
+
+            <p style="margin:0 0 16px;font-size:15px;">
+              {% trans "a new login was detected on your account" %}
+            </p>
+
+            <p style="margin:0 0 16px;font-size:13px;color:#4b5563;">
+              {% trans "if this was not you please change your password immediately" %}
+            </p>
+
+            <hr style="margin:0 0 16px;border:0;border-top:1px solid #e5e7eb;">
+
+            <p style="margin:0 0 4px;font-size:14px;font-weight:bold;">
+              Spent
+            </p>
+
+            <p style="margin:0;font-size:12px;color:#6b7280;">
+              Develop by PQD
+            </p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>

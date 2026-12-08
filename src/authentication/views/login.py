@@ -14,6 +14,7 @@ def login_view(request: HttpRequest) -> HttpResponse:
 
     if form.is_valid() and form.user:
         user = form.user
+
         login(request, user)
 
         user.send_login_email()

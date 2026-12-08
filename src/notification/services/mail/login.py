@@ -1,3 +1,4 @@
+from django.utils.translation import gettext_lazy as _
 from pydantic import BaseModel
 
 from notification.services.base import BaseMailService
@@ -8,7 +9,7 @@ class LoginMailContext(BaseModel):
 
 
 class LoginMailService(BaseMailService):
-    _subject: str = "[no-reply] Test send mail feature"
+    _subject: str = str(_("new login detected"))
     _template: str = "mail/login.html"
 
     def send(self, to: str | list[str], context: LoginMailContext):

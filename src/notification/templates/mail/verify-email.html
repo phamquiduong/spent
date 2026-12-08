@@ -7,11 +7,11 @@
         <tr>
           <td>
             <p style="margin:0 0 12px;font-size:15px;">
-              Hi {{ username }},
+              {% blocktrans with username=username %}Hello {{ username }},{% endblocktrans %}
             </p>
 
             <p style="margin:0 0 16px;font-size:15px;">
-              {% trans "your 6 digit verification code" %}:
+              {% trans "your verification code is" %}
             </p>
 
             <p style="margin:0 0 16px;padding:12px;background:#f3f4f6;text-align:center;font-size:26px;font-weight:bold;letter-spacing:6px;font-family:Courier,monospace;">
@@ -19,11 +19,21 @@
             </p>
 
             <p style="margin:0 0 8px;font-size:13px;color:#4b5563;">
-              {% trans 'your code will expired at' %} {{ expired_at }}
+              {% blocktrans with expired_at=expired_at %}This code will expire at {{ expired_at }}.{% endblocktrans %}
+            </p>
+
+            <p style="margin:0 0 16px;font-size:12px;color:#6b7280;">
+              {% trans "if you did not request this verification code please ignore this email" %}
+            </p>
+
+            <hr style="margin:0 0 16px;border:0;border-top:1px solid #e5e7eb;">
+
+            <p style="margin:0 0 4px;font-size:14px;font-weight:bold;">
+              Spent
             </p>
 
             <p style="margin:0;font-size:12px;color:#6b7280;">
-              {% trans "if you did not request this ignore this email" %}
+              Develop by PQD
             </p>
           </td>
         </tr>
