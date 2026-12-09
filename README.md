@@ -46,6 +46,12 @@
 > docker compose --profile tunnel  up -d
 > ```
 
+> Run migrate
+>
+> ```bash
+> docker compose exec django uv run python manage.py migrate
+> ```
+
 > After .env file, re-run the Django service
 >
 > ```bash
