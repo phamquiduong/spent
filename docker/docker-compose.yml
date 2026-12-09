@@ -50,13 +50,6 @@ services:
       - worker
     restart: always
 
-  cloudflared:
-    image: cloudflare/cloudflared:latest
-    command: tunnel --url http://nginx:80
-    profiles:
-      - deploy
-    restart: always
-
   nginx:
     build:
       context: ..

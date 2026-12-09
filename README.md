@@ -15,3 +15,39 @@
 > ```powershell
 > .\scripts\run.bat
 > ```
+
+<br>
+
+## Deploying
+
+> Clone docker compose production file
+>
+> ```bash
+> curl -L -o docker-compose.yml "https://raw.githubusercontent.com/phamquiduong/spent/refs/heads/main/docker/docker-compose.prod.yml"
+> ```
+
+> Setup `.env` file from [.env.example](https://github.com/phamquiduong/spent/blob/main/docker/.env.example) file
+
+> Run PostgreSQL and Redis
+>
+> ```bash
+> docker compose --profile database up -d
+> ```
+
+> Pull and run Django, Nginx and Worker
+>
+> ```bash
+> docker compose --profile backend  --profile worker up -d --pull always
+> ```
+
+> Run tunnel
+>
+> ```bash
+> docker compose --profile tunnel  up -d
+> ```
+
+> After .env file, re-run the Django service
+>
+> ```bash
+> docker compose up django -d
+> ```
