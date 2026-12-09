@@ -1,4 +1,4 @@
-import * as bootstrap from 'https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js';
+import * as bootstrap from '/static/bootstrap/bootstrap.bundle.min.js';
 
 const toastElement = document.getElementById('liveToast');
 
