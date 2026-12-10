@@ -15,4 +15,4 @@ COPY /src /src
 
 EXPOSE 8000
 
-CMD ["uv", "run", "gunicorn", "main.asgi:application", "--worker-class", "asgi", "--bind", "0.0.0.0:8000"]
+CMD ["uv", "run", "gunicorn", "main.wsgi:application", "--bind", "0.0.0.0:8000"]
