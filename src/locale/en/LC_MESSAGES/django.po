@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 01:22+0700\n"
-"PO-Revision-Date: 2026-12-09 01:23+0700\n"
+"POT-Creation-Date: 2026-12-11 02:34+0700\n"
+"PO-Revision-Date: 2026-12-11 02:35+0700\n"
 "Last-Translator: \n"
 "Language-Team: English\n"
 "Language: en\n"
@@ -27,10 +27,10 @@ msgid "telegram"
 msgstr "Telegram"
 
 msgid "account status"
-msgstr "Account status"
+msgstr "Account Status"
 
 msgid "important dates"
-msgstr "Important dates"
+msgstr "Important Dates"
 
 msgid "current password incorrect"
 msgstr "Current password is incorrect"
@@ -42,19 +42,19 @@ msgid "password mismatch"
 msgstr "Passwords do not match"
 
 msgid "username taken"
-msgstr "This username is already taken, please choose another"
+msgstr "This username is already taken, please choose another one"
 
 msgid "otp code incorrect"
-msgstr "OTP code is incorrect"
+msgstr "Incorrect OTP code"
 
 msgid "user"
 msgstr "User"
 
 msgid "otp code"
-msgstr "OTP code"
+msgstr "OTP Code"
 
 msgid "expiration time"
-msgstr "Expiration time"
+msgstr "Expiration Time"
 
 msgid "otp"
 msgstr "OTP"
@@ -62,35 +62,41 @@ msgstr "OTP"
 msgid "otps"
 msgstr "OTPs"
 
+msgid "username"
+msgstr "Username"
+
 msgid "last password change"
-msgstr "Last password change"
+msgstr "Last Password Change"
 
 msgid "email address"
-msgstr "Email address"
+msgstr "Email Address"
 
 msgid "email verified"
 msgstr "Email verified successfully"
 
+msgid "google id"
+msgstr "Google ID"
+
 msgid "phone number"
-msgstr "Phone number"
+msgstr "Phone Number"
 
 msgid "first name"
-msgstr "First name"
+msgstr "First Name"
 
 msgid "last name"
-msgstr "Last name"
+msgstr "Last Name"
 
 msgid "middle name"
-msgstr "Middle name"
+msgstr "Middle Name"
 
 msgid "language"
 msgstr "Language"
 
 msgid "telegram bot token"
-msgstr "Telegram bot token"
+msgstr "Telegram Bot Token"
 
 msgid "telegram chat id"
-msgstr "Telegram chat ID"
+msgstr "Telegram Chat ID"
 
 msgid "suspicious login alert"
 msgstr "You just logged into Spent. If this wasn't you, please report it to us immediately."
@@ -99,31 +105,28 @@ msgid "users"
 msgstr "Users"
 
 msgid "change password"
-msgstr "Change password"
+msgstr "Change Password"
 
 msgid "last changed"
-msgstr "Last changed"
+msgstr "Last Changed"
 
 msgid "verify"
 msgstr "Verify"
 
 msgid "full name"
-msgstr "Full name"
-
-msgid "username"
-msgstr "Username"
+msgstr "Full Name"
 
 msgid "back to update profile page"
-msgstr "Back to update profile page"
+msgstr "Back to Update Profile Page"
 
 msgid "current password"
-msgstr "Current password"
+msgstr "Current Password"
 
 msgid "password"
 msgstr "Password"
 
 msgid "confirm password"
-msgstr "Confirm password"
+msgstr "Confirm Password"
 
 msgid "update"
 msgstr "Update"
@@ -132,22 +135,22 @@ msgid "register"
 msgstr "Register"
 
 msgid "register new account"
-msgstr "Register new account"
+msgstr "Register New Account"
 
 msgid "create account"
-msgstr "Create account"
+msgstr "Create Account"
 
 msgid "already have an account"
 msgstr "Already have an account?"
 
 msgid "login now"
-msgstr "Login now"
+msgstr "Login Now"
 
 msgid "update profile"
-msgstr "Update profile"
+msgstr "Update Profile"
 
 msgid "verify email"
-msgstr "Verify email"
+msgstr "Verify Email"
 
 msgid "password changed"
 msgstr "Password changed successfully"
@@ -174,16 +177,25 @@ msgid "username not found"
 msgstr "Username not found"
 
 msgid "password incorrect"
-msgstr "Password is incorrect"
+msgstr "Incorrect password"
 
 msgid "login"
 msgstr "Login"
 
 msgid "welcome back"
-msgstr "Welcome back"
+msgstr "Welcome Back"
+
+msgid "or login with"
+msgstr "Or login with"
+
+msgid "Google"
+msgstr "Google"
 
 msgid "no account"
 msgstr "Don't have an account?"
+
+msgid "login by google success"
+msgstr "Logged in with Google successfully"
 
 msgid "login success"
 msgstr "Logged in successfully"
@@ -231,50 +243,50 @@ msgid "request"
 msgstr "Request"
 
 msgid "response code"
-msgstr "Response code"
+msgstr "Response Code"
 
 msgid "response body"
-msgstr "Response body"
+msgstr "Response Body"
 
 msgid "status"
 msgstr "Status"
 
 msgid "api call history"
-msgstr "API call history"
+msgstr "API Call History"
 
 msgid "api call histories"
-msgstr "API call histories"
+msgstr "API Call Histories"
 
 msgid "subject"
 msgstr "Subject"
 
 msgid "html content"
-msgstr "HTML content"
+msgstr "HTML Content"
 
 msgid "recipients"
 msgstr "Recipients"
 
 msgid "email sending history"
-msgstr "Email sending history"
+msgstr "Email Sending History"
 
 msgid "email sending histories"
-msgstr "Email sending histories"
+msgstr "Email Sending Histories"
 
 msgid "new login detected"
-msgstr "New login detected"
+msgstr "New Login Detected"
 
 msgid "verify your email address"
-msgstr "Verify your email address"
+msgstr "Verify Your Email Address"
 
 #, python-format
 msgid "Hello %(username)s,"
 msgstr "Hello %(username)s,"
 
 msgid "a new login was detected on your account"
-msgstr "A new login was detected on your account."
+msgstr "A new login was detected on your account"
 
 msgid "if this was not you please change your password immediately"
-msgstr "If this wasn't you, please change your password immediately."
+msgstr "If this was not you, please change your password immediately"
 
 msgid "your verification code is"
 msgstr "Your verification code is"
@@ -284,4 +296,4 @@ msgid "This code will expire at %(expired_at)s."
 msgstr "This code will expire at %(expired_at)s."
 
 msgid "if you did not request this verification code please ignore this email"
-msgstr "If you did not request this verification code, please ignore this email."
+msgstr "If you did not request this verification code, please ignore this email"

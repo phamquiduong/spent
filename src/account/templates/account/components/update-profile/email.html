@@ -8,11 +8,11 @@
     <div>
       <h5>{% trans 'email address' %}</h5>
       <span>
-        {% if form.email and user.email_verified %}
+        {% if user.email and user.email_verified %}
         <i class="bi bi-patch-check"></i>
         {% endif %}
 
-        {% if form.email and not user.email_verified %}
+        {% if user.email and not user.email_verified %}
         <i class="bi bi-patch-exclamation"></i>
         {% endif %}
 

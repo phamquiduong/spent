@@ -8,6 +8,6 @@ phone_number_validator = RegexValidator(
 
 
 username_validator = RegexValidator(
-    regex=r"^[a-zA-Z0-9_]+$",
+    regex=r"^(?!g_[0-9]+$)[a-zA-Z0-9_]+$",
     message=_("invalid username format"),
 )

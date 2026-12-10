@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 01:22+0700\n"
-"PO-Revision-Date: 2026-12-09 01:22+0700\n"
+"POT-Creation-Date: 2026-12-11 02:34+0700\n"
+"PO-Revision-Date: 2026-12-11 02:34+0700\n"
 "Last-Translator: \n"
 "Language-Team: Vietnamese\n"
 "Language: vi\n"
@@ -62,6 +62,9 @@ msgstr "OTP"
 msgid "otps"
 msgstr "Các mã OTP"
 
+msgid "username"
+msgstr "Tên đăng nhập"
+
 msgid "last password change"
 msgstr "Lần đổi mật khẩu cuối"
 
@@ -70,6 +73,9 @@ msgstr "Địa chỉ email"
 
 msgid "email verified"
 msgstr "Xác minh email thành công"
+
+msgid "google id"
+msgstr "ID Google"
 
 msgid "phone number"
 msgstr "Số điện thoại"
@@ -109,9 +115,6 @@ msgstr "Xác minh"
 
 msgid "full name"
 msgstr "Họ và tên"
-
-msgid "username"
-msgstr "Tên đăng nhập"
 
 msgid "back to update profile page"
 msgstr "Quay lại trang cập nhật hồ sơ"
@@ -182,8 +185,17 @@ msgstr "Đăng nhập"
 msgid "welcome back"
 msgstr "Chào mừng bạn quay trở lại"
 
+msgid "or login with"
+msgstr "Hoặc đăng nhập bằng"
+
+msgid "Google"
+msgstr "Google"
+
 msgid "no account"
 msgstr "Chưa có tài khoản?"
+
+msgid "login by google success"
+msgstr "Đăng nhập bằng Google thành công"
 
 msgid "login success"
 msgstr "Đăng nhập thành công"

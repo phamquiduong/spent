@@ -17,6 +17,9 @@ services:
       DB_NAME: ${PG_DB}
       # Redis
       REDIS_URL: redis://:${REDIS_PASS}@redis:6379
+      # Google Client
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET}
     volumes:
       - ../src:/src
       - ../static:/static

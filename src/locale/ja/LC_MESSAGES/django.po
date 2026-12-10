@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 01:22+0700\n"
-"PO-Revision-Date: 2026-12-09 01:22+0700\n"
+"POT-Creation-Date: 2026-12-11 02:34+0700\n"
+"PO-Revision-Date: 2026-12-11 02:35+0700\n"
 "Last-Translator: \n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -21,13 +21,13 @@ msgid "profile"
 msgstr "プロフィール"
 
 msgid "preferences"
-msgstr "設定"
+msgstr "環境設定"
 
 msgid "telegram"
 msgstr "Telegram"
 
 msgid "account status"
-msgstr "アカウント状態"
+msgstr "アカウントステータス"
 
 msgid "important dates"
 msgstr "重要な日付"
@@ -45,13 +45,13 @@ msgid "username taken"
 msgstr "このユーザー名は既に使用されています。別のユーザー名を選択してください"
 
 msgid "otp code incorrect"
-msgstr "認証コード（OTP）が正しくありません"
+msgstr "OTPコードが正しくありません"
 
 msgid "user"
 msgstr "ユーザー"
 
 msgid "otp code"
-msgstr "認証コード（OTP）"
+msgstr "OTPコード"
 
 msgid "expiration time"
 msgstr "有効期限"
@@ -62,6 +62,9 @@ msgstr "OTP"
 msgid "otps"
 msgstr "OTP一覧"
 
+msgid "username"
+msgstr "ユーザー名"
+
 msgid "last password change"
 msgstr "最終パスワード変更日時"
 
@@ -69,7 +72,10 @@ msgid "email address"
 msgstr "メールアドレス"
 
 msgid "email verified"
-msgstr "メールアドレスの認証が完了しました"
+msgstr "メールアドレスの確認が完了しました"
+
+msgid "google id"
+msgstr "Google ID"
 
 msgid "phone number"
 msgstr "電話番号"
@@ -93,28 +99,25 @@ msgid "telegram chat id"
 msgstr "TelegramチャットID"
 
 msgid "suspicious login alert"
-msgstr "Spentへの新しいログインがありました。心当たりがない場合は、直ちにご連絡ください。"
+msgstr "Spentへの新しいログインが検出されました。心当たりがない場合は、直ちにご連絡ください。"
 
 msgid "users"
 msgstr "ユーザー一覧"
 
 msgid "change password"
-msgstr "パスワード変更"
+msgstr "パスワードを変更"
 
 msgid "last changed"
-msgstr "最終更新"
+msgstr "最終更新日時"
 
 msgid "verify"
-msgstr "認証する"
+msgstr "認証"
 
 msgid "full name"
 msgstr "氏名"
 
-msgid "username"
-msgstr "ユーザー名"
-
 msgid "back to update profile page"
-msgstr "プロフィール更新ページに戻る"
+msgstr "プロフィール編集ページに戻る"
 
 msgid "current password"
 msgstr "現在のパスワード"
@@ -129,25 +132,25 @@ msgid "update"
 msgstr "更新"
 
 msgid "register"
-msgstr "新規登録"
+msgstr "登録"
 
 msgid "register new account"
 msgstr "新規アカウント登録"
 
 msgid "create account"
-msgstr "アカウント作成"
+msgstr "アカウントを作成"
 
 msgid "already have an account"
-msgstr "すでにアカウントをお持ちですか？"
+msgstr "既にアカウントをお持ちですか？"
 
 msgid "login now"
 msgstr "今すぐログイン"
 
 msgid "update profile"
-msgstr "プロフィール更新"
+msgstr "プロフィールを更新"
 
 msgid "verify email"
-msgstr "メールアドレス認証"
+msgstr "メールアドレスを認証"
 
 msgid "password changed"
 msgstr "パスワードを変更しました"
@@ -159,7 +162,7 @@ msgid "profile updated"
 msgstr "プロフィールを更新しました"
 
 msgid "otp code sent"
-msgstr "認証コード（OTP）を送信しました"
+msgstr "OTPコードを送信しました"
 
 msgid "verify email sent"
 msgstr "認証メールを送信しました"
@@ -168,7 +171,7 @@ msgid "login required"
 msgstr "続行するにはログインしてください"
 
 msgid "already logged in"
-msgstr "すでにログインしています"
+msgstr "既にログインしています"
 
 msgid "username not found"
 msgstr "ユーザー名が見つかりません"
@@ -182,14 +185,23 @@ msgstr "ログイン"
 msgid "welcome back"
 msgstr "おかえりなさい"
 
+msgid "or login with"
+msgstr "または以下でログイン"
+
+msgid "Google"
+msgstr "Google"
+
 msgid "no account"
 msgstr "アカウントをお持ちでないですか？"
+
+msgid "login by google success"
+msgstr "Googleでのログインに成功しました"
 
 msgid "login success"
 msgstr "ログインしました"
 
 msgid "goodbye"
-msgstr "ログアウトしました"
+msgstr "さようなら"
 
 msgid "menu"
 msgstr "メニュー"
@@ -213,10 +225,10 @@ msgid "invalid international phone"
 msgstr "有効な国際電話番号を入力してください（例: +819012345678）"
 
 msgid "invalid username format"
-msgstr "ユーザー名には半角英数字とアンダースコア（_）のみ使用できます"
+msgstr "ユーザー名には英数字とアンダースコア（_）のみ使用できます"
 
 msgid "pending"
-msgstr "待機中"
+msgstr "保留中"
 
 msgid "running"
 msgstr "実行中"
@@ -249,7 +261,7 @@ msgid "subject"
 msgstr "件名"
 
 msgid "html content"
-msgstr "HTML本文"
+msgstr "HTMLコンテンツ"
 
 msgid "recipients"
 msgstr "宛先"
@@ -261,10 +273,10 @@ msgid "email sending histories"
 msgstr "メール送信履歴一覧"
 
 msgid "new login detected"
-msgstr "新しいログインが検出されました"
+msgstr "新しいログインを検出しました"
 
 msgid "verify your email address"
-msgstr "メールアドレスの認証"
+msgstr "メールアドレスの確認"
 
 #, python-format
 msgid "Hello %(username)s,"
@@ -277,11 +289,11 @@ msgid "if this was not you please change your password immediately"
 msgstr "心当たりがない場合は、直ちにパスワードを変更してください"
 
 msgid "your verification code is"
-msgstr "認証コードは次のとおりです"
+msgstr "認証コードは以下の通りです"
 
 #, python-format
 msgid "This code will expire at %(expired_at)s."
-msgstr "このコードの有効期限は %(expired_at)s です。"
+msgstr "このコードの有効期限は %(expired_at)s までです。"
 
 msgid "if you did not request this verification code please ignore this email"
-msgstr "この認証コードをリクエストしていない場合は、このメールを無視してください"
+msgstr "この認証コードに心当たりがない場合は、このメールを破棄してください"

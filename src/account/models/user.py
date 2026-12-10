@@ -1,12 +1,14 @@
 from typing import Any, ClassVar
 
+from django.contrib.auth import login
 from django.contrib.auth.models import AbstractUser
 from django.contrib.auth.models import UserManager as AbstractUserManager
 from django.db import models
+from django.http import HttpRequest
 from django.utils.translation import gettext_lazy as _
 
 from account.models.otp import OTP
-from common.validators import phone_number_validator
+from common.validators import phone_number_validator, username_validator
 from notification.services.base import Notification
 from notification.services.mail.login import LoginMailContext, LoginMailService
 from notification.services.mail.verify_email import VerifyEmailMailContext, VerifyEmailMailService
@@ -24,14 +26,31 @@ class UserManager(AbstractUserManager):
     def normalize_email(cls, email):
         return super().normalize_email(email) if email is not None else None
 
+    def create_google_user(self, google_id: str, email: str, **extra_fields) -> User:
+        user = self.create_user(username=f"g_{google_id}", google_id=google_id, **extra_fields)
+
+        # Remove email conflict not verified
+        self.filter(email=email, email_verified=False).update(email=None)
+
+        if not self.filter(email=email).exists():
+            user.save_verified_email(email)
+
+        return user
+
 
 class User(AbstractUser):
+    # Username
+    username = models.CharField(_("username"), max_length=255, unique=True, validators=[username_validator])
+
     # Password
     last_password_change = models.DateTimeField(_("last password change"), auto_now_add=True)
 
     # Email
     email = models.EmailField(_("email address"), unique=True, blank=True, null=True)
     email_verified = models.BooleanField(_("email verified"), default=False)
+
+    # Google ID
+    google_id = models.CharField(_("google id"), max_length=255, unique=True, null=True, blank=True)
 
     # Phone number
     phone_number = models.CharField(
@@ -44,9 +63,9 @@ class User(AbstractUser):
     )
 
     # Profile
-    first_name = models.CharField(_("first name"), max_length=150, blank=True, null=True)
-    last_name = models.CharField(_("last name"), max_length=150, blank=True, null=True)
-    middle_name = models.CharField(_("middle name"), max_length=150, blank=True, null=True)
+    first_name = models.CharField(_("first name"), max_length=128, blank=True, null=True)
+    last_name = models.CharField(_("last name"), max_length=128, blank=True, null=True)
+    middle_name = models.CharField(_("middle name"), max_length=128, blank=True, null=True)
 
     @property
     def full_name(self):
@@ -84,6 +103,16 @@ class User(AbstractUser):
                 OTP.objects.filter(user=self).delete()
 
         super().save(*args, **kwargs)
+
+    def save_verified_email(self, email: str):
+        self.email = email
+        self.email_verified = True
+        super().save(update_fields=["email", "email_verified"])
+
+    def login(self, request: HttpRequest) -> None:
+        login(request, self)
+        self.send_login_email()
+        self.send_login_notification()
 
     def send_login_email(self):
         if self.email and self.email_verified:
