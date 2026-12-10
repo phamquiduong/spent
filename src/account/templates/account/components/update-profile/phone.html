@@ -8,7 +8,7 @@
     </div>
     <div>
       <h5>{% trans 'phone number' %}</h5>
-      <span>{{ user.phone_number }}</span>
+      <span>{{ user.phone_number|default:'-' }}</span>
     </div>
   </summary>
   <div class="accordion-body">
