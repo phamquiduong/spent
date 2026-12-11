@@ -23,7 +23,7 @@
 > Clone docker compose production file
 >
 > ```bash
-> curl -L -o docker-compose.yml "https://raw.githubusercontent.com/phamquiduong/spent/refs/heads/main/docker/docker-compose.prod.yml"
+> curl -L -o docker-compose.yml "https://raw.githubusercontent.com/phamquiduong/spent/refs/heads/release/docker/docker-compose.prod.yml"
 > ```
 
 > Setup `.env` file from [.env.example](https://github.com/phamquiduong/spent/blob/main/docker/.env.example) file
