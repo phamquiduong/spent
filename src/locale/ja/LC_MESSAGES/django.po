@@ -1,13 +1,8 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 02:34+0700\n"
+"POT-Creation-Date: 2026-12-11 17:26+0700\n"
 "PO-Revision-Date: 2026-12-11 02:35+0700\n"
 "Last-Translator: \n"
 "Language-Team: Japanese\n"
@@ -104,38 +99,17 @@ msgstr "Spentへの新しいログインが検出されました。心当たり�
 msgid "users"
 msgstr "ユーザー一覧"
 
-msgid "change password"
-msgstr "パスワードを変更"
+msgid "register"
+msgstr "登録"
 
-msgid "last changed"
-msgstr "最終更新日時"
-
-msgid "verify"
-msgstr "認証"
-
-msgid "full name"
-msgstr "氏名"
-
-msgid "back to update profile page"
-msgstr "プロフィール編集ページに戻る"
-
-msgid "current password"
-msgstr "現在のパスワード"
+msgid "register new account"
+msgstr "新規アカウント登録"
 
 msgid "password"
 msgstr "パスワード"
 
 msgid "confirm password"
 msgstr "パスワード（確認）"
-
-msgid "update"
-msgstr "更新"
-
-msgid "register"
-msgstr "登録"
-
-msgid "register new account"
-msgstr "新規アカウント登録"
 
 msgid "create account"
 msgstr "アカウントを作成"
@@ -146,20 +120,59 @@ msgstr "既にアカウントをお持ちですか？"
 msgid "login now"
 msgstr "今すぐログイン"
 
+msgid "update email address"
+msgstr "メールアドレスを更新"
+
+msgid "back to update profile page"
+msgstr "プロフィール編集ページに戻る"
+
+msgid "verify"
+msgstr "認証"
+
+msgid "update"
+msgstr "更新"
+
+msgid "update full name"
+msgstr "氏名を更新"
+
 msgid "update profile"
 msgstr "プロフィールを更新"
 
+msgid "last changed"
+msgstr "最終更新日時"
+
+msgid "full name"
+msgstr "氏名"
+
+msgid "update language"
+msgstr "言語を更新"
+
+msgid "change password"
+msgstr "パスワードを変更"
+
+msgid "current password"
+msgstr "現在のパスワード"
+
+msgid "update phone number"
+msgstr "電話番号を更新"
+
+msgid "update telegram"
+msgstr "Telegramを更新"
+
+msgid "update username"
+msgstr "ユーザー名を更新"
+
 msgid "verify email"
 msgstr "メールアドレスを認証"
-
-msgid "password changed"
-msgstr "パスワードを変更しました"
 
 msgid "account created"
 msgstr "アカウントを作成しました"
 
 msgid "profile updated"
 msgstr "プロフィールを更新しました"
+
+msgid "password changed"
+msgstr "パスワードを変更しました"
 
 msgid "otp code sent"
 msgstr "OTPコードを送信しました"
@@ -278,7 +291,6 @@ msgstr "新しいログインを検出しました"
 msgid "verify your email address"
 msgstr "メールアドレスの確認"
 
-#, python-format
 msgid "Hello %(username)s,"
 msgstr "%(username)s 様、"
 
@@ -291,7 +303,6 @@ msgstr "心当たりがない場合は、直ちにパスワードを変更して
 msgid "your verification code is"
 msgstr "認証コードは以下の通りです"
 
-#, python-format
 msgid "This code will expire at %(expired_at)s."
 msgstr "このコードの有効期限は %(expired_at)s までです。"
 

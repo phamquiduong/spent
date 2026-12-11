@@ -1,13 +1,8 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 02:34+0700\n"
+"POT-Creation-Date: 2026-12-11 17:26+0700\n"
 "PO-Revision-Date: 2026-12-11 02:34+0700\n"
 "Last-Translator: \n"
 "Language-Team: Vietnamese\n"
@@ -104,38 +99,17 @@ msgstr "Bạn vừa đăng nhập vào Spent. Nếu không phải bạn, hãy b�
 msgid "users"
 msgstr "Người dùng"
 
-msgid "change password"
-msgstr "Đổi mật khẩu"
+msgid "register"
+msgstr "Đăng ký"
 
-msgid "last changed"
-msgstr "Cập nhật lần cuối"
-
-msgid "verify"
-msgstr "Xác minh"
-
-msgid "full name"
-msgstr "Họ và tên"
-
-msgid "back to update profile page"
-msgstr "Quay lại trang cập nhật hồ sơ"
-
-msgid "current password"
-msgstr "Mật khẩu hiện tại"
+msgid "register new account"
+msgstr "Đăng ký tài khoản mới"
 
 msgid "password"
 msgstr "Mật khẩu"
 
 msgid "confirm password"
 msgstr "Xác nhận mật khẩu"
-
-msgid "update"
-msgstr "Cập nhật"
-
-msgid "register"
-msgstr "Đăng ký"
-
-msgid "register new account"
-msgstr "Đăng ký tài khoản mới"
 
 msgid "create account"
 msgstr "Tạo tài khoản"
@@ -146,20 +120,59 @@ msgstr "Đã có tài khoản?"
 msgid "login now"
 msgstr "Đăng nhập ngay"
 
+msgid "update email address"
+msgstr "Cập nhật địa chỉ email"
+
+msgid "back to update profile page"
+msgstr "Quay lại trang cập nhật hồ sơ"
+
+msgid "verify"
+msgstr "Xác minh"
+
+msgid "update"
+msgstr "Cập nhật"
+
+msgid "update full name"
+msgstr "Cập nhật họ và tên"
+
 msgid "update profile"
 msgstr "Cập nhật hồ sơ"
 
+msgid "last changed"
+msgstr "Cập nhật lần cuối"
+
+msgid "full name"
+msgstr "Họ và tên"
+
+msgid "update language"
+msgstr "Cập nhật ngôn ngữ"
+
+msgid "change password"
+msgstr "Đổi mật khẩu"
+
+msgid "current password"
+msgstr "Mật khẩu hiện tại"
+
+msgid "update phone number"
+msgstr "Cập nhật số điện thoại"
+
+msgid "update telegram"
+msgstr "Cập nhật Telegram"
+
+msgid "update username"
+msgstr "Cập nhật tên đăng nhập"
+
 msgid "verify email"
 msgstr "Xác minh email"
-
-msgid "password changed"
-msgstr "Đổi mật khẩu thành công"
 
 msgid "account created"
 msgstr "Tạo tài khoản thành công"
 
 msgid "profile updated"
 msgstr "Cập nhật hồ sơ thành công"
+
+msgid "password changed"
+msgstr "Đổi mật khẩu thành công"
 
 msgid "otp code sent"
 msgstr "Đã gửi mã OTP"

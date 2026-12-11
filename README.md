@@ -37,13 +37,13 @@
 > Pull and run Django, Nginx and Worker
 >
 > ```bash
-> docker compose --profile backend  --profile worker up -d --pull always
+> docker compose --profile backend --profile worker up -d --pull always
 > ```
 
 > Run tunnel
 >
 > ```bash
-> docker compose --profile tunnel  up -d
+> docker compose --profile tunnel up -d
 > ```
 
 > Run migrate
