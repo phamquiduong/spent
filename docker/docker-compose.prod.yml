@@ -45,6 +45,8 @@ services:
 
   nginx:
     image: phamquiduong/spent-nginx:latest
+    ports:
+      - ${NGINX_PORT}:80
     profiles:
       - backend
     restart: always
