@@ -1,21 +1,39 @@
-from typing import ClassVar
-
 from django import forms
 
 from account.models import User
 
 
-class UpdateProfileForm(forms.ModelForm):
+class UpdateUsernameForm(forms.ModelForm):
     class Meta:
         model = User
-        fields: ClassVar[list[str]] = [
-            "username",
-            "email",
-            "phone_number",
-            "first_name",
-            "last_name",
-            "middle_name",
-            "language",
-            "telegram_bot_token",
-            "telegram_chat_id",
-        ]
+        fields = ("username",)
+
+
+class UpdateEmailForm(forms.ModelForm):
+    class Meta:
+        model = User
+        fields = ("email",)
+
+
+class UpdatePhoneForm(forms.ModelForm):
+    class Meta:
+        model = User
+        fields = ("phone_number",)
+
+
+class UpdateFullNameForm(forms.ModelForm):
+    class Meta:
+        model = User
+        fields = "first_name", "last_name", "middle_name"
+
+
+class UpdateLanguageForm(forms.ModelForm):
+    class Meta:
+        model = User
+        fields = ("language",)
+
+
+class UpdateTelegramForm(forms.ModelForm):
+    class Meta:
+        model = User
+        fields = "telegram_bot_token", "telegram_chat_id"

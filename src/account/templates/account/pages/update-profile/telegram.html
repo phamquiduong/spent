@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% load i18n %}
+
+{% block title %}
+{% trans 'update telegram' %}
+{% endblock title %}
+
+{% block nav %}
+{% include "components/nav.html" with path="account-update-telegram" %}
+{% endblock nav %}
+
+{% block main %}
+<div class="container mt-9 mb-5 fs-sm" style="max-width: 35rem">
+  &lt;&lt; <a href="{% url 'account-update-profile' %}">{% trans 'back to update profile page' %}</a>
+</div>
+
+<div class="container bg-1 p-9 rounded border shadow" style="max-width: 35rem">
+  <h4 class="text-center mb-9 mt-5">{% trans 'update telegram' %}</h4>
+
+  <form method="post" class="mb-5">
+    {% csrf_token %}
+
+    <div class="form-field mb-5">
+      <label for="inputTelegramBotToken" class="form-label">{% trans 'telegram bot token' %}</label>
+      <input type="text" class="form-control" id="inputTelegramBotToken" name="telegram_bot_token" value="{{ form.telegram_bot_token.value|default:'' }}" />
+      {% include "components/field-error.html" with name="telegram_bot_token" %}
+    </div>
+
+    <div class="form-field mb-9">
+      <label for="inputTelegramChatId" class="form-label">{% trans 'telegram chat id' %}</label>
+      <input type="text" class="form-control" id="inputTelegramChatId" name="telegram_chat_id" value="{{ form.telegram_chat_id.value|default:'' }}" />
+      {% include "components/field-error.html" with name="telegram_chat_id" %}
+    </div>
+
+    <div class="d-grid gap-2">
+      <button type="submit" class="theme-primary btn-solid">{% trans 'update' %}</button>
+    </div>
+  </form>
+</div>
+{% endblock main %}

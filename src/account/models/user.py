@@ -116,7 +116,10 @@ class User(AbstractUser):
 
     def send_login_email(self):
         if self.email and self.email_verified:
-            LoginMailService().send(to=self.email, context=LoginMailContext(username=self.username))
+            LoginMailService().send(
+                to=self.email,
+                context=LoginMailContext(username=self.first_name or self.email or self.username),
+            )
 
     def send_login_notification(self):
         msg = _("suspicious login alert")

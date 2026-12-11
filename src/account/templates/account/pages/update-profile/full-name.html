@@ -1,16 +1,26 @@
+{% extends "base.html" %}
+
 {% load i18n %}
 
-<details class="accordion-item">
-  <summary class="accordion-header">
-    <div class="me-5 fs-2xl">
-      <i class="bi bi-person-square"></i>
-    </div>
-    <div>
-      <h5>{% trans 'full name' %}</h5>
-      <span>{{ user.full_name|default:'-' }}</span>
-    </div>
-  </summary>
-  <div class="accordion-body">
+{% block title %}
+{% trans 'update full name' %}
+{% endblock title %}
+
+{% block nav %}
+{% include "components/nav.html" with path="account-update-full-name" %}
+{% endblock nav %}
+
+{% block main %}
+<div class="container mt-9 mb-5 fs-sm" style="max-width: 35rem">
+  &lt;&lt; <a href="{% url 'account-update-profile' %}">{% trans 'back to update profile page' %}</a>
+</div>
+
+<div class="container bg-1 p-9 rounded border shadow" style="max-width: 35rem">
+  <h4 class="text-center mb-9 mt-5">{% trans 'update full name' %}</h4>
+
+  <form method="post" class="mb-5">
+    {% csrf_token %}
+
     <div class="form-field mb-5">
       <label for="inputFirstName" class="form-label">{% trans 'first name' %}</label>
       <input type="text" class="form-control" id="inputFirstName" name="first_name" value="{{ form.first_name.value|default:'' }}" />
@@ -23,10 +33,15 @@
       {% include "components/field-error.html" with name="middle_name" %}
     </div>
 
-    <div class="form-field">
+    <div class="form-field mb-9">
       <label for="inputLastName" class="form-label">{% trans 'last name' %}</label>
       <input type="text" class="form-control" id="inputLastName" name="last_name" value="{{ form.last_name.value|default:'' }}" />
       {% include "components/field-error.html" with name="last_name" %}
     </div>
-  </div>
-</details>
+
+    <div class="d-grid gap-2">
+      <button type="submit" class="theme-primary btn-solid">{% trans 'update' %}</button>
+    </div>
+  </form>
+</div>
+{% endblock main %}

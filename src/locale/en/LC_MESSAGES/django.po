@@ -1,13 +1,8 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 02:34+0700\n"
+"POT-Creation-Date: 2026-12-11 17:26+0700\n"
 "PO-Revision-Date: 2026-12-11 02:35+0700\n"
 "Last-Translator: \n"
 "Language-Team: English\n"
@@ -104,38 +99,17 @@ msgstr "You just logged into Spent. If this wasn't you, please report it to us i
 msgid "users"
 msgstr "Users"
 
-msgid "change password"
-msgstr "Change Password"
+msgid "register"
+msgstr "Register"
 
-msgid "last changed"
-msgstr "Last Changed"
-
-msgid "verify"
-msgstr "Verify"
-
-msgid "full name"
-msgstr "Full Name"
-
-msgid "back to update profile page"
-msgstr "Back to Update Profile Page"
-
-msgid "current password"
-msgstr "Current Password"
+msgid "register new account"
+msgstr "Register New Account"
 
 msgid "password"
 msgstr "Password"
 
 msgid "confirm password"
 msgstr "Confirm Password"
-
-msgid "update"
-msgstr "Update"
-
-msgid "register"
-msgstr "Register"
-
-msgid "register new account"
-msgstr "Register New Account"
 
 msgid "create account"
 msgstr "Create Account"
@@ -146,20 +120,59 @@ msgstr "Already have an account?"
 msgid "login now"
 msgstr "Login Now"
 
+msgid "update email address"
+msgstr "Update Email Address"
+
+msgid "back to update profile page"
+msgstr "Back to Update Profile Page"
+
+msgid "verify"
+msgstr "Verify"
+
+msgid "update"
+msgstr "Update"
+
+msgid "update full name"
+msgstr "Update Full Name"
+
 msgid "update profile"
 msgstr "Update Profile"
 
+msgid "last changed"
+msgstr "Last Changed"
+
+msgid "full name"
+msgstr "Full Name"
+
+msgid "update language"
+msgstr "Update Language"
+
+msgid "change password"
+msgstr "Change Password"
+
+msgid "current password"
+msgstr "Current Password"
+
+msgid "update phone number"
+msgstr "Update Phone Number"
+
+msgid "update telegram"
+msgstr "Update Telegram"
+
+msgid "update username"
+msgstr "Update Username"
+
 msgid "verify email"
 msgstr "Verify Email"
-
-msgid "password changed"
-msgstr "Password changed successfully"
 
 msgid "account created"
 msgstr "Account created successfully"
 
 msgid "profile updated"
 msgstr "Profile updated successfully"
+
+msgid "password changed"
+msgstr "Password changed successfully"
 
 msgid "otp code sent"
 msgstr "OTP code sent"
@@ -278,7 +291,6 @@ msgstr "New Login Detected"
 msgid "verify your email address"
 msgstr "Verify Your Email Address"
 
-#, python-format
 msgid "Hello %(username)s,"
 msgstr "Hello %(username)s,"
 
@@ -291,7 +303,6 @@ msgstr "If this was not you, please change your password immediately"
 msgid "your verification code is"
 msgstr "Your verification code is"
 
-#, python-format
 msgid "This code will expire at %(expired_at)s."
 msgstr "This code will expire at %(expired_at)s."
 

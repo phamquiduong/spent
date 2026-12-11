@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+
+{% load i18n %}
+
+{% block title %}
+{% trans 'update profile' %}
+{% endblock title %}
+
+{% block nav %}
+{% include "components/nav.html" with path="account-update-profile" %}
+{% endblock nav %}
+
+{% block main %}
+<div class="container bg-1 mt-9 p-5 rounded border shadow" style="max-width: 35rem">
+  <h4 class="text-center mb-9 mt-5">{% trans 'update profile' %}</h4>
+
+  <ul class="list-group mb-5">
+    <!-- Username -->
+    <li class="list-group-item py-5" onclick="window.location.href=`{% url 'account-update-username' %}`;" style="cursor: pointer;">
+      <div class="d-flex">
+        <div class="me-5 fs-2xl" style="width: 2.3rem;">
+          <i class="bi bi-person"></i>
+        </div>
+        <div>
+          <h5>{% trans 'username' %}</h5>
+          <span>{{ user.username }}</span>
+        </div>
+      </div>
+    </li>
+
+    <!-- Email -->
+    <li class="list-group-item py-5" onclick="window.location.href=`{% url 'account-update-email' %}`;" style="cursor: pointer;">
+      <div class="d-flex">
+        <div class="me-5 fs-2xl" style="width: 2.3rem;">
+          <i class="bi bi-envelope"></i>
+        </div>
+        <div>
+          <h5>{% trans 'email address' %}</h5>
+          <span>
+            {{ user.email|default:'-' }}
+
+            {% if user.email %}
+            <span class="ms-1">
+              {% if user.email_verified %}
+              <i class="bi bi-patch-check fg-success"></i>
+              {% else %}
+              <i class="bi bi-patch-exclamation fg-warning"></i>
+              {% endif %}
+            </span>
+            {% endif %}
+          </span>
+        </div>
+      </div>
+    </li>
+
+    <!-- Phone -->
+    <li class="list-group-item py-5" onclick="window.location.href=`{% url 'account-update-phone' %}`;" style="cursor: pointer;">
+      <div class="d-flex">
+        <div class="me-5 fs-2xl" style="width: 2.3rem;">
+          <i class="bi bi-person"></i>
+        </div>
+        <div>
+          <h5>{% trans 'phone number' %}</h5>
+          <span>{{ user.phone_number|default:'-' }}</span>
+        </div>
+      </div>
+    </li>
+
+    <!-- Change password -->
+    <li class="list-group-item py-5" onclick="window.location.href=`{% url 'account-update-password' %}`;" style="cursor: pointer;">
+      <div class="d-flex">
+        <div class="me-5 fs-2xl" style="width: 2.3rem;">
+          <i class="bi bi-key"></i>
+        </div>
+        <div>
+          <h5>{% trans 'password' %}</h5>
+          <span>{% trans 'last changed' %}: {{ user.last_password_change }}</span>
+        </div>
+      </div>
+    </li>
+
+    <!-- Full name -->
+    <li class="list-group-item py-5" onclick="window.location.href=`{% url 'account-update-full-name' %}`;" style="cursor: pointer;">
+      <div class="d-flex">
+        <div class="me-5 fs-2xl" style="width: 2.3rem;">
+          <i class="bi bi-person-square"></i>
+        </div>
+        <div>
+          <h5>{% trans 'full name' %}</h5>
+          <span>{{ user.full_name|default:'-' }}</span>
+        </div>
+      </div>
+    </li>
+
+    <!-- Language -->
+    <li class="list-group-item py-5" onclick="window.location.href=`{% url 'account-update-language' %}`;" style="cursor: pointer;">
+      <div class="d-flex">
+        <div class="me-5 fs-2xl" style="width: 2.3rem;">
+          <i class="bi bi-translate"></i>
+        </div>
+        <div>
+          <h5>{% trans 'language' %}</h5>
+          <span>{{ user.get_language_display }}</span>
+        </div>
+      </div>
+    </li>
+
+    <!-- Telegram -->
+    <li class="list-group-item py-5" onclick="window.location.href=`{% url 'account-update-telegram' %}`;" style="cursor: pointer;">
+      <div class="d-flex">
+        <div class="me-5 fs-2xl" style="width: 2.3rem;">
+          <i class="bi bi-telegram"></i>
+        </div>
+        <div>
+          <h5>{% trans 'telegram' %}</h5>
+          <span>
+            {% if user.telegram_bot_token and user.telegram_chat_id %}
+            <i class="bi bi-check2-circle"></i>
+            {% else %}
+            -
+            {% endif %}
+          </span>
+        </div>
+      </div>
+    </li>
+  </ul>
+</div>
+{% endblock main %}
