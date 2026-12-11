@@ -7,7 +7,7 @@ const themes = ['light', 'dark', 'auto'];
 const icons = {
   light: '<i class="bi bi-sun"></i>',
   dark: '<i class="bi bi-moon-stars"></i>',
-  auto: '<i class="bi bi-stars"></i>',
+  auto: '<i class="bi bi-circle-half"></i>',
 };
 
 function applyTheme(theme) {
