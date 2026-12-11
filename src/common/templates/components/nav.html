@@ -18,7 +18,7 @@
       <div class="drawer-body">
         <ul class="navbar-nav me-auto mb-2 md:mb-0">
           <li class="nav-item">
-            <a class="{% if path == 'account-register' %}active{% endif %} nav-link" aria-current="page" href="{% url 'home' %}">
+            <a class="{% if path == 'home' %}active{% endif %} nav-link" aria-current="page" href="{% url 'home' %}">
               {% trans 'home' %}
             </a>
           </li>
@@ -26,10 +26,10 @@
 
         <hr>
 
-        <ul class="nav navbar-nav">
+        <ul class="nav navbar-nav flex-row">
           <li class="nav-item">
             <button id="theme-toggle" type="button" class="btn-outline theme-secondary me-4 px-5">
-              <i class="bi bi-stars"></i>
+              <i class="bi bi-circle-half"></i>
             </button>
             <!-- Switch theme -->
             <script src="{% static 'js/switch-theme.js' %}"></script>
@@ -37,7 +37,7 @@
 
           {% if user.is_authenticated %}
           <li class="nav-item">
-            <button class="btn-outline theme-primary px-5" type="button" data-bs-toggle="menu" aria-expanded="false">
+            <button class="btn-outline theme-primary px-5 {% if path|slice:':14' == 'account-update' %}active{% endif %}" type="button" data-bs-toggle="menu" aria-expanded="false">
               {{ user.first_name|default:user.username }}
               <i class="bi bi-chevron-down"></i>
             </button>
