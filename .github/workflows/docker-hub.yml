@@ -98,14 +98,15 @@ jobs:
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
       - name: Install dependencies
+        working-directory: web
         run: uv sync --frozen --no-dev --no-install-project
 
       - name: Collect static
-        working-directory: src
+        working-directory: web/src
         run: uv run --no-sync python manage.py collectstatic --noinput
 
       - name: Move static
-        run: mv static docker/nginx/static
+        run: mv web/static docker/nginx/static
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v4
