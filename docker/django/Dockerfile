@@ -7,11 +7,11 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends gettext \
     && rm -rf /var/lib/apt/lists/*
 
-COPY pyproject.toml uv.lock ./
+COPY web/pyproject.toml web/uv.lock ./
 RUN uv sync --frozen --no-dev --no-install-project --no-cache
 
 WORKDIR /src
-COPY /src /src
+COPY web/src /src
 
 EXPOSE 8000
 

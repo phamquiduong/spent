@@ -3,7 +3,7 @@ FROM nginx:1.30.8
 EXPOSE 80
 
 COPY docker/nginx/default.conf /etc/nginx/conf.d/default.conf
-COPY static /app/static
+COPY docker/nginx/static /app/static
 
 RUN set -eux; \
     find /app/static -type f \

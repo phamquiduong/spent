@@ -1,4 +1,5 @@
 # Python
+.venv/
 __pycache__/
 
 # Environment
@@ -6,4 +7,4 @@ __pycache__/
 
 # Docker data
 /docker/postgresql/
-/static/
+/docker/nginx/static/

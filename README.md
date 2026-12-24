@@ -11,19 +11,11 @@
 ## Run Docker compose
 
 > Install Docker Desktop: https://www.docker.com/products/docker-desktop/
->
-> ```powershell
-> .\scripts\run.bat
-> ```
 
-<br>
-
-## Deploying
-
-> Clone docker compose production file
+> Change directory to docker folder
 >
 > ```bash
-> curl -L -o docker-compose.yml "https://raw.githubusercontent.com/phamquiduong/spent/refs/heads/main/docker/docker-compose.prod.yml"
+> cd docker
 > ```
 
 > Setup `.env` file from [.env.example](https://github.com/phamquiduong/spent/blob/main/docker/.env.example) file
@@ -31,29 +23,23 @@
 > Run PostgreSQL and Redis
 >
 > ```bash
-> docker compose --profile database up -d
+> docker compose up postgresql redis -d
 > ```
 
-> Pull and run Django, Nginx and Worker
+> Run Django web, Celery worker and Nginx
 >
 > ```bash
-> docker compose --profile backend --profile worker up -d --pull always
+> docker compose up django celery nginx --build -d
 > ```
 
-> Run tunnel
->
-> ```bash
-> docker compose --profile tunnel up -d
-> ```
-
-> Run migrate
+> Migrate
 >
 > ```bash
 > docker compose exec django uv run python manage.py migrate
 > ```
 
-> After .env file, re-run the Django service
+> Collect static
 >
 > ```bash
-> docker compose up django -d
+> docker compose exec django uv run --no-sync python manage.py collectstatic --noinput
 > ```
