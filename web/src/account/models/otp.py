@@ -16,11 +16,7 @@ def get_expired_at() -> datetime:
 
 
 class OTP(models.Model):
-    user = models.OneToOneField(
-        "account.User",
-        on_delete=models.CASCADE,
-        verbose_name=_("user"),
-    )
+    user = models.OneToOneField("account.User", on_delete=models.CASCADE, verbose_name=_("user"))
     code = models.CharField(_("otp code"), max_length=6, default=random_otp)
     expired_at = models.DateTimeField(_("expiration time"), default=get_expired_at)
 
@@ -28,3 +24,4 @@ class OTP(models.Model):
         db_table = "otp_code"
         verbose_name = _("otp")
         verbose_name_plural = _("otps")
+        managed = False
