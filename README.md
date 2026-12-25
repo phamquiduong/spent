@@ -35,6 +35,7 @@
 > Migrate
 >
 > ```bash
+> docker compose run --rm alembic uv run alembic upgrade head
 > docker compose exec django uv run python manage.py migrate
 > ```
 
@@ -42,4 +43,10 @@
 >
 > ```bash
 > docker compose exec django uv run --no-sync python manage.py collectstatic --noinput
+> ```
+
+> Create migration
+>
+> ```
+> alembic revision -m "create user table"
 > ```

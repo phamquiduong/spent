@@ -49,6 +49,21 @@ services:
       - ../web/src:/src
     restart: always
 
+  alembic:
+    build:
+      context: ..
+      dockerfile: docker/alembic/Dockerfile
+    environment:
+      # Database
+      DB_HOST: postgresql
+      DB_PORT: 5432
+      DB_USER: ${PG_USER}
+      DB_PASS: ${PG_PASS}
+      DB_NAME: ${PG_DB}
+    volumes:
+      - ../migration/alembic:/migration/alembic
+      - ../migration/alembic.ini:/migration/alembic.ini
+
   nginx:
     build:
       context: ..
